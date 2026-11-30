@@ -13,8 +13,8 @@ creates or updates the mirrors.
 
 Environment: HF_TOKEN (write), KAGGLE_API_TOKEN (KGAT_...).
 Requires: pip install huggingface_hub kaggle
-The same file lives in raspberry-tips/rpi-os-trends and raspberry-tips/rpi-prices-lifecycle;
-keep both copies identical.
+The same file lives in raspberry-tips/rpi-os-trends, raspberry-tips/rpi-prices-lifecycle and raspberry-tips/rpi-hat-compatibility;
+keep all copies identical.
 """
 import argparse
 import csv
