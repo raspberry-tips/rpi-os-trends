@@ -2,7 +2,7 @@ name: Update RPi OS Stats
 
 on:
   schedule:
-    - cron: '0 4 * * 1' # Jeden Montag um 04:00 UTC
+    - cron: '41 3 * * 1' # Every Monday, 03:41 UTC (off the full hour)
   workflow_dispatch:
 
 jobs:

@@ -7,7 +7,7 @@ name: Monthly Zenodo Release
 
 on:
   schedule:
-    - cron: '0 6 1 * *' # 1st of each month, 06:00 UTC
+    - cron: '23 5 1 * *' # 1st of each month, 05:23 UTC (off the full hour)
   workflow_dispatch:
 
 jobs:
