@@ -10,7 +10,7 @@ name: Mirror to Hugging Face and Kaggle
 
 on:
   schedule:
-    - cron: '0 7 2 * *' # 2nd of each month, 07:00 UTC
+    - cron: '17 7 2 * *' # 2nd of each month, 07:17 UTC (off the full hour: GitHub drops/delays runs at :00)
   workflow_dispatch:
     inputs:
       force:
