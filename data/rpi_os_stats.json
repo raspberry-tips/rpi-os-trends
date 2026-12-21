@@ -1,57 +1,57 @@
 {
-    "last_updated": "14.12.2026 20:02",
-    "last_updated_iso": "2026-12-14T20:02:00+00:00",
+    "last_updated": "21.12.2026 11:12",
+    "last_updated_iso": "2026-12-21T11:12:41+00:00",
     "source": "https://rpi-imager-stats.raspberrypi.com/",
     "top_10": [
         {
             "name": "Raspberry Pi OS (64-bit)",
-            "value": 40.44,
-            "label": "40.44%"
+            "value": 42.24,
+            "label": "42.24%"
         },
         {
             "name": "Raspberry Pi OS (other)",
-            "value": 28.78,
-            "label": "28.78%"
-        },
-        {
-            "name": "Home Assistant",
-            "value": 6.39,
-            "label": "6.39%"
+            "value": 28.25,
+            "label": "28.25%"
         },
         {
             "name": "Raspberry Pi OS (32-bit)",
-            "value": 5.99,
-            "label": "5.99%"
+            "value": 6.0,
+            "label": "6.00%"
+        },
+        {
+            "name": "Home Assistant",
+            "value": 5.27,
+            "label": "5.27%"
         },
         {
             "name": "Ubuntu",
-            "value": 4.49,
-            "label": "4.49%"
-        },
-        {
-            "name": "Bootloader (Pi 4 family)",
-            "value": 2.01,
-            "label": "2.01%"
-        },
-        {
-            "name": "Raspberry Pi OS (Legacy, 32-bit)",
-            "value": 1.44,
-            "label": "1.44%"
+            "value": 4.85,
+            "label": "4.85%"
         },
         {
             "name": "Recalbox",
-            "value": 1.27,
-            "label": "1.27%"
+            "value": 1.35,
+            "label": "1.35%"
         },
         {
-            "name": "Bootloader (Pi 5 family)",
-            "value": 1.0,
-            "label": "1.00%"
+            "name": "Bootloader (Pi 4 family)",
+            "value": 1.24,
+            "label": "1.24%"
+        },
+        {
+            "name": "Raspberry Pi OS (Legacy, 32-bit)",
+            "value": 1.13,
+            "label": "1.13%"
         },
         {
             "name": "RetroPie",
-            "value": 0.89,
-            "label": "0.89%"
+            "value": 0.98,
+            "label": "0.98%"
+        },
+        {
+            "name": "OctoPi",
+            "value": 0.98,
+            "label": "0.98%"
         }
     ],
     "snapshot": {
@@ -59,73 +59,330 @@
             "today": [
                 {
                     "name": "Raspberry Pi OS (64-bit)",
-                    "value": 40.44,
-                    "label": "40.44%"
+                    "value": 42.24,
+                    "label": "42.24%"
                 },
                 {
                     "name": "Raspberry Pi OS (other)",
-                    "value": 28.78,
-                    "label": "28.78%"
-                },
-                {
-                    "name": "Home Assistant",
-                    "value": 6.39,
-                    "label": "6.39%"
+                    "value": 28.25,
+                    "label": "28.25%"
                 },
                 {
                     "name": "Raspberry Pi OS (32-bit)",
-                    "value": 5.99,
-                    "label": "5.99%"
+                    "value": 6.0,
+                    "label": "6.00%"
+                },
+                {
+                    "name": "Home Assistant",
+                    "value": 5.27,
+                    "label": "5.27%"
                 },
                 {
                     "name": "Ubuntu",
-                    "value": 4.49,
-                    "label": "4.49%"
-                },
-                {
-                    "name": "Bootloader (Pi 4 family)",
-                    "value": 2.01,
-                    "label": "2.01%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
-                    "value": 1.44,
-                    "label": "1.44%"
+                    "value": 4.85,
+                    "label": "4.85%"
                 },
                 {
                     "name": "Recalbox",
-                    "value": 1.27,
-                    "label": "1.27%"
+                    "value": 1.35,
+                    "label": "1.35%"
                 },
                 {
-                    "name": "Bootloader (Pi 5 family)",
-                    "value": 1.0,
-                    "label": "1.00%"
+                    "name": "Bootloader (Pi 4 family)",
+                    "value": 1.24,
+                    "label": "1.24%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
+                    "value": 1.13,
+                    "label": "1.13%"
                 },
                 {
                     "name": "RetroPie",
-                    "value": 0.89,
-                    "label": "0.89%"
-                },
-                {
-                    "name": "Mainsail OS",
-                    "value": 0.78,
-                    "label": "0.78%"
-                },
-                {
-                    "name": "LibreELEC",
-                    "value": 0.74,
-                    "label": "0.74%"
+                    "value": 0.98,
+                    "label": "0.98%"
                 },
                 {
                     "name": "OctoPi",
-                    "value": 0.73,
-                    "label": "0.73%"
+                    "value": 0.98,
+                    "label": "0.98%"
+                },
+                {
+                    "name": "Bootloader (Pi 5 family)",
+                    "value": 0.96,
+                    "label": "0.96%"
+                },
+                {
+                    "name": "Mainsail OS",
+                    "value": 0.84,
+                    "label": "0.84%"
                 },
                 {
                     "name": "DietPi",
-                    "value": 0.71,
-                    "label": "0.71%"
+                    "value": 0.55,
+                    "label": "0.55%"
+                },
+                {
+                    "name": "Kali Linux",
+                    "value": 0.49,
+                    "label": "0.49%"
+                },
+                {
+                    "name": "LibreELEC",
+                    "value": 0.48,
+                    "label": "0.48%"
+                },
+                {
+                    "name": "moOde audio player",
+                    "value": 0.41,
+                    "label": "0.41%"
+                },
+                {
+                    "name": "Volumio",
+                    "value": 0.38,
+                    "label": "0.38%"
+                },
+                {
+                    "name": "PINN",
+                    "value": 0.34,
+                    "label": "0.34%"
+                },
+                {
+                    "name": "Android by emteria",
+                    "value": 0.26,
+                    "label": "0.26%"
+                },
+                {
+                    "name": "Ultramarine Linux",
+                    "value": 0.25,
+                    "label": "0.25%"
+                },
+                {
+                    "name": "Anthias",
+                    "value": 0.23,
+                    "label": "0.23%"
+                },
+                {
+                    "name": "piCorePlayer",
+                    "value": 0.22,
+                    "label": "0.22%"
+                },
+                {
+                    "name": "Homebridge",
+                    "value": 0.21,
+                    "label": "0.21%"
+                },
+                {
+                    "name": "Armbian OS",
+                    "value": 0.19,
+                    "label": "0.19%"
+                },
+                {
+                    "name": "Alpine Linux",
+                    "value": 0.19,
+                    "label": "0.19%"
+                },
+                {
+                    "name": "OSMC",
+                    "value": 0.16,
+                    "label": "0.16%"
+                },
+                {
+                    "name": "Falcon Player (FPP)",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "DAKboard",
+                    "value": 0.13,
+                    "label": "0.13%"
+                },
+                {
+                    "name": "ADS-B Feeder Image",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "RaspAP",
+                    "value": 0.11,
+                    "label": "0.11%"
+                },
+                {
+                    "name": "eBlockerOS",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "RISC OS Pi",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "FullPageOS",
+                    "value": 0.09,
+                    "label": "0.09%"
+                },
+                {
+                    "name": "openHAB",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "SimplyPrint - 3D print anywhere, smarter",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "OpenCCU",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "OctoKlipperPi",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "Fugo One",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "Bass ARM (Android)",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "SatNOGS",
+                    "value": 0.05,
+                    "label": "0.05%"
+                },
+                {
+                    "name": "Gladys Assistant",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "FreedomBox",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "evcc",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
+                    "name": "OpenCCU Nightly Snapshots",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
+                    "name": "Homey Self-Hosted Server",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
+                    "name": "Yodeck Digital Signage",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "nymea",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "VEX Tournament Manager",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "LoLaOS",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "Apertis",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "1Play Digital Signage",
+                    "value": 0.01,
+                    "label": "0.01%"
+                }
+            ],
+            "week": [
+                {
+                    "name": "Raspberry Pi OS (64-bit)",
+                    "value": 38.34,
+                    "label": "38.34%"
+                },
+                {
+                    "name": "Raspberry Pi OS (other)",
+                    "value": 30.17,
+                    "label": "30.17%"
+                },
+                {
+                    "name": "Home Assistant",
+                    "value": 6.57,
+                    "label": "6.57%"
+                },
+                {
+                    "name": "Raspberry Pi OS (32-bit)",
+                    "value": 5.8,
+                    "label": "5.80%"
+                },
+                {
+                    "name": "Ubuntu",
+                    "value": 4.21,
+                    "label": "4.21%"
+                },
+                {
+                    "name": "Recalbox",
+                    "value": 1.61,
+                    "label": "1.61%"
+                },
+                {
+                    "name": "Bootloader (Pi 4 family)",
+                    "value": 1.6,
+                    "label": "1.60%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
+                    "value": 1.32,
+                    "label": "1.32%"
+                },
+                {
+                    "name": "OctoPi",
+                    "value": 1.14,
+                    "label": "1.14%"
+                },
+                {
+                    "name": "RetroPie",
+                    "value": 1.05,
+                    "label": "1.05%"
+                },
+                {
+                    "name": "Bootloader (Pi 5 family)",
+                    "value": 0.99,
+                    "label": "0.99%"
+                },
+                {
+                    "name": "Mainsail OS",
+                    "value": 0.86,
+                    "label": "0.86%"
+                },
+                {
+                    "name": "LibreELEC",
+                    "value": 0.79,
+                    "label": "0.79%"
+                },
+                {
+                    "name": "DietPi",
+                    "value": 0.7,
+                    "label": "0.70%"
                 },
                 {
                     "name": "moOde audio player",
@@ -134,16 +391,26 @@
                 },
                 {
                     "name": "Kali Linux",
-                    "value": 0.52,
-                    "label": "0.52%"
+                    "value": 0.55,
+                    "label": "0.55%"
                 },
                 {
                     "name": "Volumio",
-                    "value": 0.33,
-                    "label": "0.33%"
+                    "value": 0.44,
+                    "label": "0.44%"
+                },
+                {
+                    "name": "PINN",
+                    "value": 0.27,
+                    "label": "0.27%"
                 },
                 {
                     "name": "Android by emteria",
+                    "value": 0.26,
+                    "label": "0.26%"
+                },
+                {
+                    "name": "piCorePlayer",
                     "value": 0.24,
                     "label": "0.24%"
                 },
@@ -153,24 +420,276 @@
                     "label": "0.22%"
                 },
                 {
-                    "name": "PINN",
-                    "value": 0.2,
-                    "label": "0.20%"
-                },
-                {
                     "name": "Alpine Linux",
-                    "value": 0.17,
-                    "label": "0.17%"
+                    "value": 0.22,
+                    "label": "0.22%"
                 },
                 {
-                    "name": "Ultramarine Linux",
-                    "value": 0.17,
-                    "label": "0.17%"
+                    "name": "Falcon Player (FPP)",
+                    "value": 0.16,
+                    "label": "0.16%"
                 },
                 {
                     "name": "Armbian OS",
                     "value": 0.16,
                     "label": "0.16%"
+                },
+                {
+                    "name": "Ultramarine Linux",
+                    "value": 0.16,
+                    "label": "0.16%"
+                },
+                {
+                    "name": "Anthias",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "DAKboard",
+                    "value": 0.14,
+                    "label": "0.14%"
+                },
+                {
+                    "name": "OSMC",
+                    "value": 0.14,
+                    "label": "0.14%"
+                },
+                {
+                    "name": "FullPageOS",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "RaspAP",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "OpenCCU",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "Bass ARM (Android)",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "RISC OS Pi",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "openHAB",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "OctoKlipperPi",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "ADS-B Feeder Image",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "evcc",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "Gladys Assistant",
+                    "value": 0.05,
+                    "label": "0.05%"
+                },
+                {
+                    "name": "SimplyPrint - 3D print anywhere, smarter",
+                    "value": 0.05,
+                    "label": "0.05%"
+                },
+                {
+                    "name": "eBlockerOS",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "Yodeck Digital Signage",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "Homey Self-Hosted Server",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "Repetier-Server",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "FreedomBox",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "LoLaOS",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "Apertis",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "Misc utility images",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "Screenly Digital Signage",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "VEX Tournament Manager",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "MoodleBox",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "SatNOGS",
+                    "value": 0.01,
+                    "label": "0.01%"
+                }
+            ],
+            "month": [
+                {
+                    "name": "Raspberry Pi OS (64-bit)",
+                    "value": 37.96,
+                    "label": "37.96%"
+                },
+                {
+                    "name": "Raspberry Pi OS (other)",
+                    "value": 28.97,
+                    "label": "28.97%"
+                },
+                {
+                    "name": "Home Assistant",
+                    "value": 7.06,
+                    "label": "7.06%"
+                },
+                {
+                    "name": "Raspberry Pi OS (32-bit)",
+                    "value": 6.1,
+                    "label": "6.10%"
+                },
+                {
+                    "name": "Ubuntu",
+                    "value": 4.37,
+                    "label": "4.37%"
+                },
+                {
+                    "name": "Bootloader (Pi 4 family)",
+                    "value": 1.69,
+                    "label": "1.69%"
+                },
+                {
+                    "name": "Recalbox",
+                    "value": 1.59,
+                    "label": "1.59%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
+                    "value": 1.46,
+                    "label": "1.46%"
+                },
+                {
+                    "name": "OctoPi",
+                    "value": 1.22,
+                    "label": "1.22%"
+                },
+                {
+                    "name": "RetroPie",
+                    "value": 1.1,
+                    "label": "1.10%"
+                },
+                {
+                    "name": "Bootloader (Pi 5 family)",
+                    "value": 1.01,
+                    "label": "1.01%"
+                },
+                {
+                    "name": "Mainsail OS",
+                    "value": 0.86,
+                    "label": "0.86%"
+                },
+                {
+                    "name": "LibreELEC",
+                    "value": 0.81,
+                    "label": "0.81%"
+                },
+                {
+                    "name": "DietPi",
+                    "value": 0.73,
+                    "label": "0.73%"
+                },
+                {
+                    "name": "moOde audio player",
+                    "value": 0.65,
+                    "label": "0.65%"
+                },
+                {
+                    "name": "Kali Linux",
+                    "value": 0.56,
+                    "label": "0.56%"
+                },
+                {
+                    "name": "Volumio",
+                    "value": 0.43,
+                    "label": "0.43%"
+                },
+                {
+                    "name": "PINN",
+                    "value": 0.29,
+                    "label": "0.29%"
+                },
+                {
+                    "name": "Homebridge",
+                    "value": 0.27,
+                    "label": "0.27%"
+                },
+                {
+                    "name": "Falcon Player (FPP)",
+                    "value": 0.24,
+                    "label": "0.24%"
+                },
+                {
+                    "name": "piCorePlayer",
+                    "value": 0.24,
+                    "label": "0.24%"
+                },
+                {
+                    "name": "Android by emteria",
+                    "value": 0.24,
+                    "label": "0.24%"
+                },
+                {
+                    "name": "Alpine Linux",
+                    "value": 0.22,
+                    "label": "0.22%"
+                },
+                {
+                    "name": "Armbian OS",
+                    "value": 0.19,
+                    "label": "0.19%"
                 },
                 {
                     "name": "Anthias",
@@ -183,274 +702,17 @@
                     "label": "0.15%"
                 },
                 {
-                    "name": "piCorePlayer",
-                    "value": 0.14,
-                    "label": "0.14%"
-                },
-                {
                     "name": "DAKboard",
-                    "value": 0.13,
-                    "label": "0.13%"
+                    "value": 0.15,
+                    "label": "0.15%"
                 },
                 {
-                    "name": "Gladys Assistant",
-                    "value": 0.12,
-                    "label": "0.12%"
-                },
-                {
-                    "name": "Falcon Player (FPP)",
-                    "value": 0.11,
-                    "label": "0.11%"
+                    "name": "FullPageOS",
+                    "value": 0.15,
+                    "label": "0.15%"
                 },
                 {
                     "name": "RaspAP",
-                    "value": 0.1,
-                    "label": "0.10%"
-                },
-                {
-                    "name": "FullPageOS",
-                    "value": 0.1,
-                    "label": "0.10%"
-                },
-                {
-                    "name": "OpenCCU",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "OctoKlipperPi",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "openHAB",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "evcc",
-                    "value": 0.05,
-                    "label": "0.05%"
-                },
-                {
-                    "name": "Bass ARM (Android)",
-                    "value": 0.05,
-                    "label": "0.05%"
-                },
-                {
-                    "name": "Yodeck Digital Signage",
-                    "value": 0.04,
-                    "label": "0.04%"
-                },
-                {
-                    "name": "RISC OS Pi",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "FreedomBox",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "SimplyPrint - 3D print anywhere, smarter",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "Homey Self-Hosted Server",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "ADS-B Feeder Image",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "eBlockerOS",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "Web3 Pi",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "Misc utility images",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "SatNOGS",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "MoodleBox",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "VEX Tournament Manager",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "Screenly Digital Signage",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "LoLaOS",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "nymea",
-                    "value": 0.0,
-                    "label": "0.00%"
-                }
-            ],
-            "week": [
-                {
-                    "name": "Raspberry Pi OS (64-bit)",
-                    "value": 39.09,
-                    "label": "39.09%"
-                },
-                {
-                    "name": "Raspberry Pi OS (other)",
-                    "value": 28.97,
-                    "label": "28.97%"
-                },
-                {
-                    "name": "Home Assistant",
-                    "value": 6.96,
-                    "label": "6.96%"
-                },
-                {
-                    "name": "Raspberry Pi OS (32-bit)",
-                    "value": 6.04,
-                    "label": "6.04%"
-                },
-                {
-                    "name": "Ubuntu",
-                    "value": 4.26,
-                    "label": "4.26%"
-                },
-                {
-                    "name": "Bootloader (Pi 4 family)",
-                    "value": 1.66,
-                    "label": "1.66%"
-                },
-                {
-                    "name": "Recalbox",
-                    "value": 1.39,
-                    "label": "1.39%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
-                    "value": 1.34,
-                    "label": "1.34%"
-                },
-                {
-                    "name": "OctoPi",
-                    "value": 1.11,
-                    "label": "1.11%"
-                },
-                {
-                    "name": "Bootloader (Pi 5 family)",
-                    "value": 1.02,
-                    "label": "1.02%"
-                },
-                {
-                    "name": "RetroPie",
-                    "value": 1.01,
-                    "label": "1.01%"
-                },
-                {
-                    "name": "Mainsail OS",
-                    "value": 0.83,
-                    "label": "0.83%"
-                },
-                {
-                    "name": "LibreELEC",
-                    "value": 0.73,
-                    "label": "0.73%"
-                },
-                {
-                    "name": "moOde audio player",
-                    "value": 0.72,
-                    "label": "0.72%"
-                },
-                {
-                    "name": "DietPi",
-                    "value": 0.66,
-                    "label": "0.66%"
-                },
-                {
-                    "name": "Kali Linux",
-                    "value": 0.55,
-                    "label": "0.55%"
-                },
-                {
-                    "name": "Volumio",
-                    "value": 0.46,
-                    "label": "0.46%"
-                },
-                {
-                    "name": "PINN",
-                    "value": 0.29,
-                    "label": "0.29%"
-                },
-                {
-                    "name": "Homebridge",
-                    "value": 0.26,
-                    "label": "0.26%"
-                },
-                {
-                    "name": "Android by emteria",
-                    "value": 0.23,
-                    "label": "0.23%"
-                },
-                {
-                    "name": "piCorePlayer",
-                    "value": 0.22,
-                    "label": "0.22%"
-                },
-                {
-                    "name": "Falcon Player (FPP)",
-                    "value": 0.21,
-                    "label": "0.21%"
-                },
-                {
-                    "name": "Alpine Linux",
-                    "value": 0.21,
-                    "label": "0.21%"
-                },
-                {
-                    "name": "Anthias",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "OSMC",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "FullPageOS",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "Armbian OS",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "DAKboard",
                     "value": 0.13,
                     "label": "0.13%"
                 },
@@ -461,283 +723,21 @@
                 },
                 {
                     "name": "OpenCCU",
-                    "value": 0.11,
-                    "label": "0.11%"
-                },
-                {
-                    "name": "RaspAP",
-                    "value": 0.1,
-                    "label": "0.10%"
-                },
-                {
-                    "name": "openHAB",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "OctoKlipperPi",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "evcc",
-                    "value": 0.06,
-                    "label": "0.06%"
-                },
-                {
-                    "name": "Bass ARM (Android)",
-                    "value": 0.06,
-                    "label": "0.06%"
-                },
-                {
-                    "name": "Gladys Assistant",
-                    "value": 0.06,
-                    "label": "0.06%"
-                },
-                {
-                    "name": "RISC OS Pi",
-                    "value": 0.06,
-                    "label": "0.06%"
-                },
-                {
-                    "name": "ADS-B Feeder Image",
-                    "value": 0.05,
-                    "label": "0.05%"
-                },
-                {
-                    "name": "SimplyPrint - 3D print anywhere, smarter",
-                    "value": 0.05,
-                    "label": "0.05%"
-                },
-                {
-                    "name": "Yodeck Digital Signage",
-                    "value": 0.04,
-                    "label": "0.04%"
-                },
-                {
-                    "name": "VEX Tournament Manager",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "Homey Self-Hosted Server",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "FreedomBox",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "eBlockerOS",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "Apertis",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "Repetier-Server",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "SatNOGS",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "Misc utility images",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "Screenly Digital Signage",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "3DPrinterOS",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "LoLaOS",
-                    "value": 0.01,
-                    "label": "0.01%"
-                }
-            ],
-            "month": [
-                {
-                    "name": "Raspberry Pi OS (64-bit)",
-                    "value": 37.63,
-                    "label": "37.63%"
-                },
-                {
-                    "name": "Raspberry Pi OS (other)",
-                    "value": 28.34,
-                    "label": "28.34%"
-                },
-                {
-                    "name": "Home Assistant",
-                    "value": 7.36,
-                    "label": "7.36%"
-                },
-                {
-                    "name": "Raspberry Pi OS (32-bit)",
-                    "value": 6.25,
-                    "label": "6.25%"
-                },
-                {
-                    "name": "Ubuntu",
-                    "value": 4.54,
-                    "label": "4.54%"
-                },
-                {
-                    "name": "Bootloader (Pi 4 family)",
-                    "value": 1.75,
-                    "label": "1.75%"
-                },
-                {
-                    "name": "Recalbox",
-                    "value": 1.57,
-                    "label": "1.57%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
-                    "value": 1.51,
-                    "label": "1.51%"
-                },
-                {
-                    "name": "OctoPi",
-                    "value": 1.23,
-                    "label": "1.23%"
-                },
-                {
-                    "name": "RetroPie",
-                    "value": 1.14,
-                    "label": "1.14%"
-                },
-                {
-                    "name": "Bootloader (Pi 5 family)",
-                    "value": 1.06,
-                    "label": "1.06%"
-                },
-                {
-                    "name": "Mainsail OS",
-                    "value": 0.85,
-                    "label": "0.85%"
-                },
-                {
-                    "name": "LibreELEC",
-                    "value": 0.84,
-                    "label": "0.84%"
-                },
-                {
-                    "name": "DietPi",
-                    "value": 0.74,
-                    "label": "0.74%"
-                },
-                {
-                    "name": "moOde audio player",
-                    "value": 0.64,
-                    "label": "0.64%"
-                },
-                {
-                    "name": "Kali Linux",
-                    "value": 0.58,
-                    "label": "0.58%"
-                },
-                {
-                    "name": "Volumio",
-                    "value": 0.4,
-                    "label": "0.40%"
-                },
-                {
-                    "name": "Homebridge",
-                    "value": 0.31,
-                    "label": "0.31%"
-                },
-                {
-                    "name": "PINN",
-                    "value": 0.3,
-                    "label": "0.30%"
-                },
-                {
-                    "name": "Falcon Player (FPP)",
-                    "value": 0.26,
-                    "label": "0.26%"
-                },
-                {
-                    "name": "piCorePlayer",
-                    "value": 0.24,
-                    "label": "0.24%"
-                },
-                {
-                    "name": "Alpine Linux",
-                    "value": 0.24,
-                    "label": "0.24%"
-                },
-                {
-                    "name": "Armbian OS",
-                    "value": 0.23,
-                    "label": "0.23%"
-                },
-                {
-                    "name": "Android by emteria",
-                    "value": 0.23,
-                    "label": "0.23%"
-                },
-                {
-                    "name": "Anthias",
-                    "value": 0.17,
-                    "label": "0.17%"
-                },
-                {
-                    "name": "FullPageOS",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "OSMC",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "DAKboard",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "RaspAP",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "OpenCCU",
                     "value": 0.12,
                     "label": "0.12%"
                 },
                 {
-                    "name": "Ultramarine Linux",
-                    "value": 0.09,
-                    "label": "0.09%"
-                },
-                {
-                    "name": "openHAB",
-                    "value": 0.09,
-                    "label": "0.09%"
-                },
-                {
                     "name": "ADS-B Feeder Image",
                     "value": 0.08,
                     "label": "0.08%"
                 },
                 {
-                    "name": "evcc",
+                    "name": "openHAB",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "Bass ARM (Android)",
                     "value": 0.07,
                     "label": "0.07%"
                 },
@@ -752,7 +752,7 @@
                     "label": "0.07%"
                 },
                 {
-                    "name": "Bass ARM (Android)",
+                    "name": "evcc",
                     "value": 0.07,
                     "label": "0.07%"
                 },
@@ -778,16 +778,11 @@
                 },
                 {
                     "name": "eBlockerOS",
-                    "value": 0.02,
-                    "label": "0.02%"
+                    "value": 0.03,
+                    "label": "0.03%"
                 },
                 {
                     "name": "FreedomBox",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "VEX Tournament Manager",
                     "value": 0.02,
                     "label": "0.02%"
                 },
@@ -797,7 +792,7 @@
                     "label": "0.02%"
                 },
                 {
-                    "name": "SatNOGS",
+                    "name": "VEX Tournament Manager",
                     "value": 0.02,
                     "label": "0.02%"
                 },
@@ -807,7 +802,7 @@
                     "label": "0.02%"
                 },
                 {
-                    "name": "Screenly Digital Signage",
+                    "name": "SatNOGS",
                     "value": 0.01,
                     "label": "0.01%"
                 },
@@ -817,12 +812,17 @@
                     "label": "0.01%"
                 },
                 {
+                    "name": "Screenly Digital Signage",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
                     "name": "Misc utility images",
                     "value": 0.01,
                     "label": "0.01%"
                 },
                 {
-                    "name": "3DPrinterOS",
+                    "name": "LoLaOS",
                     "value": 0.01,
                     "label": "0.01%"
                 }
@@ -832,8 +832,8 @@
             "today": [
                 {
                     "name": "Raspberry Pi OS (64-bit)",
-                    "value": 41.48,
-                    "label": "41.48%"
+                    "value": 43.43,
+                    "label": "43.43%"
                 },
                 {
                     "name": "Raspberry Pi OS Lite (64-bit)",
@@ -847,53 +847,320 @@
                 },
                 {
                     "name": "Raspberry Pi OS Lite (32-bit)",
-                    "value": 4.77,
-                    "label": "4.77%"
+                    "value": 4.91,
+                    "label": "4.91%"
                 },
                 {
                     "name": "Home Assistant OS 18.5 (RPi 4/400)",
-                    "value": 3.4,
-                    "label": "3.40%"
-                },
-                {
-                    "name": "SD Card Boot",
-                    "value": 2.06,
-                    "label": "2.06%"
+                    "value": 2.9,
+                    "label": "2.90%"
                 },
                 {
                     "name": "Home Assistant OS 18.5 (RPi 5)",
-                    "value": 1.91,
-                    "label": "1.91%"
+                    "value": 1.49,
+                    "label": "1.49%"
+                },
+                {
+                    "name": "SD Card Boot",
+                    "value": 1.46,
+                    "label": "1.46%"
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 32-bit)",
-                    "value": 1.51,
-                    "label": "1.51%"
-                },
-                {
-                    "name": "Home Assistant OS 18.5 (RPi 3)",
                     "value": 1.19,
                     "label": "1.19%"
                 },
                 {
-                    "name": "Raspberry Pi OS Full (64-bit)",
-                    "value": 1.02,
-                    "label": "1.02%"
-                },
-                {
-                    "name": "Ubuntu Server 24.04.5 LTS (64-bit)",
-                    "value": 0.98,
-                    "label": "0.98%"
+                    "name": "Ubuntu Desktop 24.04.5 LTS (64-bit)",
+                    "value": 1.13,
+                    "label": "1.13%"
                 },
                 {
                     "name": "Ubuntu Desktop 26.10 (64-bit)",
+                    "value": 1.11,
+                    "label": "1.11%"
+                },
+                {
+                    "name": "Home Assistant OS 18.5 (RPi 3)",
+                    "value": 1.03,
+                    "label": "1.03%"
+                },
+                {
+                    "name": "Ubuntu Server 24.04.5 LTS (64-bit)",
+                    "value": 0.99,
+                    "label": "0.99%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit) Lite",
+                    "value": 0.86,
+                    "label": "0.86%"
+                },
+                {
+                    "name": "OctoPi (stable)",
+                    "value": 0.85,
+                    "label": "0.85%"
+                },
+                {
+                    "name": "MainsailOS 3.0.2 - Raspberry Pi (64-bit)",
                     "value": 0.82,
                     "label": "0.82%"
                 },
                 {
+                    "name": "Ubuntu Server 26.10 (64-bit)",
+                    "value": 0.73,
+                    "label": "0.73%"
+                },
+                {
                     "name": "Raspberry Pi OS (Legacy, 64-bit) Lite",
-                    "value": 0.8,
-                    "label": "0.80%"
+                    "value": 0.72,
+                    "label": "0.72%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 64-bit)",
+                    "value": 0.71,
+                    "label": "0.71%"
+                },
+                {
+                    "name": "RetroPie 4.8 (RPI 2/3/Zero 2 W)",
+                    "value": 0.6,
+                    "label": "0.60%"
+                },
+                {
+                    "name": "Raspberry Pi OS Full (64-bit)",
+                    "value": 0.59,
+                    "label": "0.59%"
+                },
+                {
+                    "name": "USB Boot",
+                    "value": 0.5,
+                    "label": "0.50%"
+                },
+                {
+                    "name": "Recalbox - Raspberry Pi 3",
+                    "value": 0.48,
+                    "label": "0.48%"
+                },
+                {
+                    "name": "DietPi OS (64-bit)",
+                    "value": 0.46,
+                    "label": "0.46%"
+                },
+                {
+                    "name": "Raspberry Pi 3, 4, 400, 5 and 500 (64-bit)",
+                    "value": 0.43,
+                    "label": "0.43%"
+                },
+                {
+                    "name": "moOde audio player 10.3.8 (64-bit Trixie)",
+                    "value": 0.42,
+                    "label": "0.42%"
+                },
+                {
+                    "name": "Ubuntu Server 26.04.1 (64-bit)",
+                    "value": 0.39,
+                    "label": "0.39%"
+                },
+                {
+                    "name": "Volumio",
+                    "value": 0.36,
+                    "label": "0.36%"
+                },
+                {
+                    "name": "RetroPie 4.8 (RPI 4/400)",
+                    "value": 0.35,
+                    "label": "0.35%"
+                },
+                {
+                    "name": "PINN",
+                    "value": 0.35,
+                    "label": "0.35%"
+                },
+                {
+                    "name": "Recalbox - Raspberry Pi 4 / 400 / CM4 / GPiCase2 / PiBoyDMG",
+                    "value": 0.34,
+                    "label": "0.34%"
+                },
+                {
+                    "name": "Recalbox - Raspberry Pi 5",
+                    "value": 0.33,
+                    "label": "0.33%"
+                },
+                {
+                    "name": "LibreELEC (RPi2/RPi3)",
+                    "value": 0.28,
+                    "label": "0.28%"
+                },
+                {
+                    "name": "NVMe/USB Boot",
+                    "value": 0.27,
+                    "label": "0.27%"
+                },
+                {
+                    "name": "Ubuntu Desktop 22.04.5 LTS (64-bit)",
+                    "value": 0.21,
+                    "label": "0.21%"
+                },
+                {
+                    "name": "Homebridge trixie (64bit)",
+                    "value": 0.21,
+                    "label": "0.21%"
+                },
+                {
+                    "name": "Ultramarine",
+                    "value": 0.2,
+                    "label": "0.20%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 64-bit) Full",
+                    "value": 0.17,
+                    "label": "0.17%"
+                },
+                {
+                    "name": "OctoPi (new experimental camera stack)",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "LibreELEC (RPi4)",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "Ubuntu Server 22.04.5 LTS (64-bit)",
+                    "value": 0.14,
+                    "label": "0.14%"
+                },
+                {
+                    "name": "Ubuntu Desktop 26.04.1 (64-bit)",
+                    "value": 0.14,
+                    "label": "0.14%"
+                },
+                {
+                    "name": "DAKboard OS",
+                    "value": 0.13,
+                    "label": "0.13%"
+                },
+                {
+                    "name": "piCorePlayer 11.1.0 - 64bit",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "Anthias (Raspberry Pi 3)",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "Android 17 (RPi 3B, 3B+)",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "Alpine Linux 3.25.1 (64bit)",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "ADS-B Feeder Image v3.0.16",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "RaspAP 64-bit (arm64)",
+                    "value": 0.11,
+                    "label": "0.11%"
+                },
+                {
+                    "name": "piCorePlayer 11.1.0 - 32bit",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "eBlockerOS 4.0.2 (64-bit)",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit) Full",
+                    "value": 0.1,
+                    "label": "0.10%"
+                }
+            ],
+            "week": [
+                {
+                    "name": "Raspberry Pi OS (64-bit)",
+                    "value": 39.48,
+                    "label": "39.48%"
+                },
+                {
+                    "name": "Raspberry Pi OS Lite (64-bit)",
+                    "value": 22.2,
+                    "label": "22.20%"
+                },
+                {
+                    "name": "Raspberry Pi OS (32-bit)",
+                    "value": 6.02,
+                    "label": "6.02%"
+                },
+                {
+                    "name": "Raspberry Pi OS Lite (32-bit)",
+                    "value": 5.24,
+                    "label": "5.24%"
+                },
+                {
+                    "name": "Home Assistant OS 18.5 (RPi 4/400)",
+                    "value": 3.28,
+                    "label": "3.28%"
+                },
+                {
+                    "name": "Home Assistant OS 18.5 (RPi 5)",
+                    "value": 2.06,
+                    "label": "2.06%"
+                },
+                {
+                    "name": "SD Card Boot",
+                    "value": 1.69,
+                    "label": "1.69%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
+                    "value": 1.39,
+                    "label": "1.39%"
+                },
+                {
+                    "name": "Home Assistant OS 18.5 (RPi 3)",
+                    "value": 1.36,
+                    "label": "1.36%"
+                },
+                {
+                    "name": "OctoPi (stable)",
+                    "value": 1.05,
+                    "label": "1.05%"
+                },
+                {
+                    "name": "Ubuntu Desktop 26.10 (64-bit)",
+                    "value": 0.95,
+                    "label": "0.95%"
+                },
+                {
+                    "name": "Ubuntu Server 24.04.5 LTS (64-bit)",
+                    "value": 0.9,
+                    "label": "0.90%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 64-bit) Lite",
+                    "value": 0.87,
+                    "label": "0.87%"
+                },
+                {
+                    "name": "MainsailOS 3.0.2 - Raspberry Pi (64-bit)",
+                    "value": 0.81,
+                    "label": "0.81%"
+                },
+                {
+                    "name": "Raspberry Pi OS Full (64-bit)",
+                    "value": 0.77,
+                    "label": "0.77%"
                 },
                 {
                     "name": "Ubuntu Server 26.10 (64-bit)",
@@ -902,18 +1169,8 @@
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 32-bit) Lite",
-                    "value": 0.72,
-                    "label": "0.72%"
-                },
-                {
-                    "name": "MainsailOS 3.0.2 - Raspberry Pi (64-bit)",
-                    "value": 0.72,
-                    "label": "0.72%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 64-bit)",
-                    "value": 0.72,
-                    "label": "0.72%"
+                    "value": 0.76,
+                    "label": "0.76%"
                 },
                 {
                     "name": "moOde audio player 10.3.8 (64-bit Trixie)",
@@ -922,330 +1179,68 @@
                 },
                 {
                     "name": "USB Boot",
-                    "value": 0.7,
-                    "label": "0.70%"
-                },
-                {
-                    "name": "Ubuntu Desktop 24.04.5 LTS (64-bit)",
-                    "value": 0.68,
-                    "label": "0.68%"
-                },
-                {
-                    "name": "OctoPi (stable)",
-                    "value": 0.65,
-                    "label": "0.65%"
-                },
-                {
-                    "name": "DietPi OS (64-bit)",
-                    "value": 0.48,
-                    "label": "0.48%"
-                },
-                {
-                    "name": "Ubuntu Server 26.04.1 (64-bit)",
-                    "value": 0.47,
-                    "label": "0.47%"
-                },
-                {
-                    "name": "RetroPie 4.8 (RPI 4/400)",
-                    "value": 0.42,
-                    "label": "0.42%"
-                },
-                {
-                    "name": "Recalbox - Raspberry Pi 5",
-                    "value": 0.4,
-                    "label": "0.40%"
-                },
-                {
-                    "name": "LibreELEC (RPi2/RPi3)",
-                    "value": 0.39,
-                    "label": "0.39%"
-                },
-                {
-                    "name": "RetroPie 4.8 (RPI 2/3/Zero 2 W)",
-                    "value": 0.36,
-                    "label": "0.36%"
-                },
-                {
-                    "name": "Raspberry Pi 3, 4, 400, 5 and 500 (64-bit)",
-                    "value": 0.36,
-                    "label": "0.36%"
-                },
-                {
-                    "name": "Ubuntu Desktop 26.04.1 (64-bit)",
-                    "value": 0.35,
-                    "label": "0.35%"
+                    "value": 0.61,
+                    "label": "0.61%"
                 },
                 {
                     "name": "Recalbox - Raspberry Pi 3",
-                    "value": 0.34,
-                    "label": "0.34%"
-                },
-                {
-                    "name": "Recalbox - Raspberry Pi 4 / 400 / CM4 / GPiCase2 / PiBoyDMG",
-                    "value": 0.33,
-                    "label": "0.33%"
-                },
-                {
-                    "name": "Volumio",
-                    "value": 0.31,
-                    "label": "0.31%"
-                },
-                {
-                    "name": "NVMe/USB Boot",
-                    "value": 0.28,
-                    "label": "0.28%"
-                },
-                {
-                    "name": "LibreELEC (RPi4)",
-                    "value": 0.28,
-                    "label": "0.28%"
-                },
-                {
-                    "name": "DietPi OS (32-bit)",
-                    "value": 0.24,
-                    "label": "0.24%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 64-bit) Full",
-                    "value": 0.24,
-                    "label": "0.24%"
-                },
-                {
-                    "name": "PINN",
-                    "value": 0.21,
-                    "label": "0.21%"
-                },
-                {
-                    "name": "Ubuntu Server 22.04.5 LTS (64-bit)",
-                    "value": 0.2,
-                    "label": "0.20%"
-                },
-                {
-                    "name": "Homebridge trixie (64bit)",
-                    "value": 0.19,
-                    "label": "0.19%"
-                },
-                {
-                    "name": "Raspberry Pi OS Full (32-bit)",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "Recalbox - Raspberry Pi Zero / 1 / GPiCase1",
-                    "value": 0.15,
-                    "label": "0.15%"
-                },
-                {
-                    "name": "Android 17 (RPi 4B, CM4, 400)",
-                    "value": 0.15,
-                    "label": "0.15%"
-                },
-                {
-                    "name": "DAKboard OS",
-                    "value": 0.14,
-                    "label": "0.14%"
-                },
-                {
-                    "name": "RetroPie 4.8 (RPI 1/Zero)",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "Ubuntu Server 22.04.5 LTS (32-bit)",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "Raspberry Pi 2, 3, 4 and 400 (32-bit)",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit) Full",
-                    "value": 0.12,
-                    "label": "0.12%"
-                },
-                {
-                    "name": "Gladys Assistant (64-bit, for Rpi 3, 4 & 5)",
-                    "value": 0.12,
-                    "label": "0.12%"
-                },
-                {
-                    "name": "Alpine Linux 3.25.0 (64bit)",
-                    "value": 0.12,
-                    "label": "0.12%"
-                },
-                {
-                    "name": "Ubuntu Desktop 22.04.5 LTS (64-bit)",
-                    "value": 0.11,
-                    "label": "0.11%"
-                },
-                {
-                    "name": "RaspAP 64-bit (arm64)",
-                    "value": 0.1,
-                    "label": "0.10%"
-                }
-            ],
-            "week": [
-                {
-                    "name": "Raspberry Pi OS (64-bit)",
-                    "value": 40.27,
-                    "label": "40.27%"
-                },
-                {
-                    "name": "Raspberry Pi OS Lite (64-bit)",
-                    "value": 21.16,
-                    "label": "21.16%"
-                },
-                {
-                    "name": "Raspberry Pi OS (32-bit)",
-                    "value": 6.25,
-                    "label": "6.25%"
-                },
-                {
-                    "name": "Raspberry Pi OS Lite (32-bit)",
-                    "value": 5.02,
-                    "label": "5.02%"
-                },
-                {
-                    "name": "Home Assistant OS 18.5 (RPi 4/400)",
-                    "value": 3.51,
-                    "label": "3.51%"
-                },
-                {
-                    "name": "Home Assistant OS 18.5 (RPi 5)",
-                    "value": 2.18,
-                    "label": "2.18%"
-                },
-                {
-                    "name": "SD Card Boot",
-                    "value": 1.74,
-                    "label": "1.74%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit)",
-                    "value": 1.41,
-                    "label": "1.41%"
-                },
-                {
-                    "name": "Home Assistant OS 18.5 (RPi 3)",
-                    "value": 1.41,
-                    "label": "1.41%"
-                },
-                {
-                    "name": "OctoPi (stable)",
-                    "value": 1.04,
-                    "label": "1.04%"
-                },
-                {
-                    "name": "Ubuntu Server 24.04.5 LTS (64-bit)",
-                    "value": 0.97,
-                    "label": "0.97%"
-                },
-                {
-                    "name": "Ubuntu Desktop 26.10 (64-bit)",
-                    "value": 0.87,
-                    "label": "0.87%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 64-bit) Lite",
-                    "value": 0.83,
-                    "label": "0.83%"
-                },
-                {
-                    "name": "MainsailOS 3.0.2 - Raspberry Pi (64-bit)",
-                    "value": 0.79,
-                    "label": "0.79%"
-                },
-                {
-                    "name": "Raspberry Pi OS Full (64-bit)",
-                    "value": 0.79,
-                    "label": "0.79%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit) Lite",
-                    "value": 0.79,
-                    "label": "0.79%"
-                },
-                {
-                    "name": "Ubuntu Server 26.10 (64-bit)",
-                    "value": 0.78,
-                    "label": "0.78%"
-                },
-                {
-                    "name": "USB Boot",
-                    "value": 0.64,
-                    "label": "0.64%"
-                },
-                {
-                    "name": "moOde audio player 10.3.8 (64-bit Trixie)",
-                    "value": 0.59,
-                    "label": "0.59%"
-                },
-                {
-                    "name": "Ubuntu Desktop 24.04.5 LTS (64-bit)",
-                    "value": 0.58,
-                    "label": "0.58%"
+                    "value": 0.56,
+                    "label": "0.56%"
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 64-bit)",
-                    "value": 0.57,
-                    "label": "0.57%"
+                    "value": 0.55,
+                    "label": "0.55%"
                 },
                 {
-                    "name": "RetroPie 4.8 (RPI 2/3/Zero 2 W)",
+                    "name": "Ubuntu Desktop 24.04.5 LTS (64-bit)",
                     "value": 0.55,
                     "label": "0.55%"
                 },
                 {
                     "name": "DietPi OS (64-bit)",
-                    "value": 0.51,
-                    "label": "0.51%"
+                    "value": 0.53,
+                    "label": "0.53%"
                 },
                 {
-                    "name": "Recalbox - Raspberry Pi 3",
-                    "value": 0.5,
-                    "label": "0.50%"
+                    "name": "RetroPie 4.8 (RPI 2/3/Zero 2 W)",
+                    "value": 0.53,
+                    "label": "0.53%"
                 },
                 {
-                    "name": "Raspberry Pi 3, 4, 400, 5 and 500 (64-bit)",
+                    "name": "Ubuntu Server 26.04.1 (64-bit)",
                     "value": 0.44,
                     "label": "0.44%"
                 },
                 {
-                    "name": "Volumio",
-                    "value": 0.43,
-                    "label": "0.43%"
+                    "name": "Recalbox - Raspberry Pi 5",
+                    "value": 0.44,
+                    "label": "0.44%"
                 },
                 {
-                    "name": "Ubuntu Server 26.04.1 (64-bit)",
+                    "name": "Recalbox - Raspberry Pi 4 / 400 / CM4 / GPiCase2 / PiBoyDMG",
                     "value": 0.42,
                     "label": "0.42%"
                 },
                 {
+                    "name": "Raspberry Pi 3, 4, 400, 5 and 500 (64-bit)",
+                    "value": 0.41,
+                    "label": "0.41%"
+                },
+                {
+                    "name": "Volumio",
+                    "value": 0.41,
+                    "label": "0.41%"
+                },
+                {
                     "name": "RetroPie 4.8 (RPI 4/400)",
-                    "value": 0.39,
-                    "label": "0.39%"
-                },
-                {
-                    "name": "Recalbox - Raspberry Pi 4 / 400 / CM4 / GPiCase2 / PiBoyDMG",
-                    "value": 0.36,
-                    "label": "0.36%"
-                },
-                {
-                    "name": "Recalbox - Raspberry Pi 5",
-                    "value": 0.34,
-                    "label": "0.34%"
-                },
-                {
-                    "name": "NVMe/USB Boot",
-                    "value": 0.32,
-                    "label": "0.32%"
+                    "value": 0.4,
+                    "label": "0.40%"
                 },
                 {
                     "name": "LibreELEC (RPi2/RPi3)",
-                    "value": 0.31,
-                    "label": "0.31%"
+                    "value": 0.35,
+                    "label": "0.35%"
                 },
                 {
                     "name": "LibreELEC (RPi4)",
@@ -1253,24 +1248,34 @@
                     "label": "0.31%"
                 },
                 {
-                    "name": "PINN",
-                    "value": 0.3,
-                    "label": "0.30%"
+                    "name": "NVMe/USB Boot",
+                    "value": 0.29,
+                    "label": "0.29%"
                 },
                 {
-                    "name": "Homebridge trixie (64bit)",
-                    "value": 0.24,
-                    "label": "0.24%"
+                    "name": "PINN",
+                    "value": 0.28,
+                    "label": "0.28%"
                 },
                 {
                     "name": "Ubuntu Desktop 26.04.1 (64-bit)",
-                    "value": 0.24,
-                    "label": "0.24%"
+                    "value": 0.23,
+                    "label": "0.23%"
+                },
+                {
+                    "name": "Homebridge trixie (64bit)",
+                    "value": 0.21,
+                    "label": "0.21%"
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 64-bit) Full",
-                    "value": 0.2,
-                    "label": "0.20%"
+                    "value": 0.19,
+                    "label": "0.19%"
+                },
+                {
+                    "name": "DietPi OS (32-bit)",
+                    "value": 0.19,
+                    "label": "0.19%"
                 },
                 {
                     "name": "Ubuntu Server 22.04.5 LTS (64-bit)",
@@ -1283,42 +1288,22 @@
                     "label": "0.18%"
                 },
                 {
-                    "name": "DietPi OS (32-bit)",
-                    "value": 0.17,
-                    "label": "0.17%"
-                },
-                {
-                    "name": "Alpine Linux 3.25.0 (64bit)",
+                    "name": "LibreELEC (RPi5)",
                     "value": 0.15,
                     "label": "0.15%"
                 },
                 {
-                    "name": "moOde audio player 10.3.7 (64-bit Trixie)",
-                    "value": 0.15,
-                    "label": "0.15%"
+                    "name": "DAKboard OS",
+                    "value": 0.14,
+                    "label": "0.14%"
                 },
                 {
-                    "name": "Ubuntu Desktop 22.04.5 LTS (64-bit)",
+                    "name": "RetroPie 4.8 (RPI 1/Zero)",
                     "value": 0.14,
                     "label": "0.14%"
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 32-bit) Full",
-                    "value": 0.14,
-                    "label": "0.14%"
-                },
-                {
-                    "name": "DAKboard OS",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "FullpageOS (Stable)",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "LibreELEC (RPi5)",
                     "value": 0.13,
                     "label": "0.13%"
                 },
@@ -1328,121 +1313,131 @@
                     "label": "0.13%"
                 },
                 {
+                    "name": "Alpine Linux 3.25.1 (64bit)",
+                    "value": 0.13,
+                    "label": "0.13%"
+                },
+                {
+                    "name": "OctoPi (new experimental camera stack)",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
                     "name": "piCorePlayer 11.1.0 - 32bit",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "Ubuntu Desktop 22.04.5 LTS (64-bit)",
                     "value": 0.11,
                     "label": "0.11%"
                 },
                 {
-                    "name": "OctoPi (new experimental camera stack)",
-                    "value": 0.1,
-                    "label": "0.10%"
+                    "name": "RaspAP 64-bit (arm64)",
+                    "value": 0.11,
+                    "label": "0.11%"
                 },
                 {
-                    "name": "FPP v10.5 Pi64",
-                    "value": 0.1,
-                    "label": "0.10%"
+                    "name": "Ultramarine",
+                    "value": 0.11,
+                    "label": "0.11%"
                 }
             ],
             "month": [
                 {
                     "name": "Raspberry Pi OS (64-bit)",
-                    "value": 38.95,
-                    "label": "38.95%"
+                    "value": 39.25,
+                    "label": "39.25%"
                 },
                 {
                     "name": "Raspberry Pi OS Lite (64-bit)",
-                    "value": 20.33,
-                    "label": "20.33%"
+                    "value": 21.01,
+                    "label": "21.01%"
                 },
                 {
                     "name": "Raspberry Pi OS (32-bit)",
-                    "value": 6.51,
-                    "label": "6.51%"
+                    "value": 6.35,
+                    "label": "6.35%"
                 },
                 {
                     "name": "Raspberry Pi OS Lite (32-bit)",
-                    "value": 5.16,
-                    "label": "5.16%"
+                    "value": 5.2,
+                    "label": "5.20%"
                 },
                 {
                     "name": "Home Assistant OS 18.5 (RPi 4/400)",
-                    "value": 3.72,
-                    "label": "3.72%"
+                    "value": 3.55,
+                    "label": "3.55%"
                 },
                 {
                     "name": "Home Assistant OS 18.5 (RPi 5)",
-                    "value": 2.29,
-                    "label": "2.29%"
+                    "value": 2.21,
+                    "label": "2.21%"
                 },
                 {
                     "name": "SD Card Boot",
-                    "value": 1.82,
-                    "label": "1.82%"
+                    "value": 1.73,
+                    "label": "1.73%"
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 32-bit)",
-                    "value": 1.59,
-                    "label": "1.59%"
+                    "value": 1.53,
+                    "label": "1.53%"
                 },
                 {
                     "name": "Home Assistant OS 18.5 (RPi 3)",
-                    "value": 1.52,
-                    "label": "1.52%"
+                    "value": 1.46,
+                    "label": "1.46%"
                 },
                 {
                     "name": "OctoPi (stable)",
-                    "value": 1.15,
-                    "label": "1.15%"
+                    "value": 1.13,
+                    "label": "1.13%"
                 },
                 {
                     "name": "Ubuntu Desktop 26.10 (64-bit)",
-                    "value": 1.02,
-                    "label": "1.02%"
+                    "value": 0.99,
+                    "label": "0.99%"
                 },
                 {
                     "name": "Ubuntu Server 24.04.5 LTS (64-bit)",
-                    "value": 1.0,
-                    "label": "1.00%"
+                    "value": 0.95,
+                    "label": "0.95%"
                 },
                 {
-                    "name": "Raspberry Pi OS Full (64-bit)",
-                    "value": 0.86,
-                    "label": "0.86%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 32-bit) Lite",
+                    "name": "Raspberry Pi OS (Legacy, 64-bit) Lite",
                     "value": 0.85,
                     "label": "0.85%"
                 },
                 {
-                    "name": "Raspberry Pi OS (Legacy, 64-bit) Lite",
-                    "value": 0.84,
-                    "label": "0.84%"
+                    "name": "Raspberry Pi OS Full (64-bit)",
+                    "value": 0.82,
+                    "label": "0.82%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 32-bit) Lite",
+                    "value": 0.82,
+                    "label": "0.82%"
                 },
                 {
                     "name": "Ubuntu Server 26.10 (64-bit)",
-                    "value": 0.83,
-                    "label": "0.83%"
+                    "value": 0.8,
+                    "label": "0.80%"
                 },
                 {
                     "name": "USB Boot",
-                    "value": 0.69,
-                    "label": "0.69%"
+                    "value": 0.68,
+                    "label": "0.68%"
+                },
+                {
+                    "name": "MainsailOS 3.0.2 - Raspberry Pi (64-bit)",
+                    "value": 0.63,
+                    "label": "0.63%"
                 },
                 {
                     "name": "RetroPie 4.8 (RPI 2/3/Zero 2 W)",
-                    "value": 0.62,
-                    "label": "0.62%"
-                },
-                {
-                    "name": "Ubuntu Desktop 24.04.5 LTS (64-bit)",
-                    "value": 0.59,
-                    "label": "0.59%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 64-bit)",
-                    "value": 0.58,
-                    "label": "0.58%"
+                    "value": 0.6,
+                    "label": "0.60%"
                 },
                 {
                     "name": "Recalbox - Raspberry Pi 3",
@@ -1455,24 +1450,19 @@
                     "label": "0.57%"
                 },
                 {
-                    "name": "moOde audio player 10.3.7 (64-bit Trixie)",
-                    "value": 0.5,
-                    "label": "0.50%"
+                    "name": "Raspberry Pi OS (Legacy, 64-bit)",
+                    "value": 0.56,
+                    "label": "0.56%"
+                },
+                {
+                    "name": "Ubuntu Desktop 24.04.5 LTS (64-bit)",
+                    "value": 0.56,
+                    "label": "0.56%"
                 },
                 {
                     "name": "Raspberry Pi 3, 4, 400, 5 and 500 (64-bit)",
-                    "value": 0.47,
-                    "label": "0.47%"
-                },
-                {
-                    "name": "MainsailOS 3.0.2 - Raspberry Pi (64-bit)",
-                    "value": 0.46,
-                    "label": "0.46%"
-                },
-                {
-                    "name": "RetroPie 4.8 (RPI 4/400)",
-                    "value": 0.44,
-                    "label": "0.44%"
+                    "value": 0.45,
+                    "label": "0.45%"
                 },
                 {
                     "name": "Ubuntu Server 26.04.1 (64-bit)",
@@ -1480,34 +1470,44 @@
                     "label": "0.43%"
                 },
                 {
+                    "name": "RetroPie 4.8 (RPI 4/400)",
+                    "value": 0.42,
+                    "label": "0.42%"
+                },
+                {
                     "name": "Recalbox - Raspberry Pi 4 / 400 / CM4 / GPiCase2 / PiBoyDMG",
-                    "value": 0.43,
-                    "label": "0.43%"
+                    "value": 0.42,
+                    "label": "0.42%"
                 },
                 {
                     "name": "Volumio",
-                    "value": 0.39,
-                    "label": "0.39%"
+                    "value": 0.41,
+                    "label": "0.41%"
                 },
                 {
                     "name": "Recalbox - Raspberry Pi 5",
-                    "value": 0.39,
-                    "label": "0.39%"
+                    "value": 0.4,
+                    "label": "0.40%"
                 },
                 {
-                    "name": "LibreELEC (RPi2/RPi3)",
+                    "name": "moOde audio player 10.3.7 (64-bit Trixie)",
                     "value": 0.36,
                     "label": "0.36%"
                 },
                 {
-                    "name": "MainsailOS 3.0.0 - Raspberry Pi (64-bit)",
+                    "name": "LibreELEC (RPi2/RPi3)",
                     "value": 0.35,
                     "label": "0.35%"
                 },
                 {
                     "name": "LibreELEC (RPi4)",
-                    "value": 0.34,
-                    "label": "0.34%"
+                    "value": 0.33,
+                    "label": "0.33%"
+                },
+                {
+                    "name": "moOde audio player 10.3.8 (64-bit Trixie)",
+                    "value": 0.32,
+                    "label": "0.32%"
                 },
                 {
                     "name": "NVMe/USB Boot",
@@ -1516,28 +1516,18 @@
                 },
                 {
                     "name": "PINN",
-                    "value": 0.31,
-                    "label": "0.31%"
-                },
-                {
-                    "name": "Homebridge trixie (64bit)",
                     "value": 0.3,
                     "label": "0.30%"
                 },
                 {
-                    "name": "Ubuntu Desktop 26.04.1 (64-bit)",
+                    "name": "Homebridge trixie (64bit)",
                     "value": 0.26,
                     "label": "0.26%"
                 },
                 {
-                    "name": "Ubuntu Server 22.04.5 LTS (64-bit)",
-                    "value": 0.2,
-                    "label": "0.20%"
-                },
-                {
-                    "name": "Raspberry Pi OS (Legacy, 64-bit) Full",
-                    "value": 0.2,
-                    "label": "0.20%"
+                    "name": "Ubuntu Desktop 26.04.1 (64-bit)",
+                    "value": 0.24,
+                    "label": "0.24%"
                 },
                 {
                     "name": "Raspberry Pi OS Full (32-bit)",
@@ -1545,14 +1535,24 @@
                     "label": "0.20%"
                 },
                 {
+                    "name": "Ubuntu Server 22.04.5 LTS (64-bit)",
+                    "value": 0.19,
+                    "label": "0.19%"
+                },
+                {
+                    "name": "Raspberry Pi OS (Legacy, 64-bit) Full",
+                    "value": 0.19,
+                    "label": "0.19%"
+                },
+                {
                     "name": "DietPi OS (32-bit)",
                     "value": 0.19,
                     "label": "0.19%"
                 },
                 {
-                    "name": "DAKboard OS",
-                    "value": 0.16,
-                    "label": "0.16%"
+                    "name": "MainsailOS 3.0.0 - Raspberry Pi (64-bit)",
+                    "value": 0.18,
+                    "label": "0.18%"
                 },
                 {
                     "name": "LibreELEC (RPi5)",
@@ -1560,19 +1560,19 @@
                     "label": "0.16%"
                 },
                 {
-                    "name": "moOde audio player 10.3.8 (64-bit Trixie)",
+                    "name": "DAKboard OS",
                     "value": 0.16,
                     "label": "0.16%"
                 },
                 {
                     "name": "Raspberry Pi OS (Legacy, 32-bit) Full",
-                    "value": 0.15,
-                    "label": "0.15%"
+                    "value": 0.14,
+                    "label": "0.14%"
                 },
                 {
                     "name": "Ubuntu Desktop 22.04.5 LTS (64-bit)",
-                    "value": 0.15,
-                    "label": "0.15%"
+                    "value": 0.14,
+                    "label": "0.14%"
                 },
                 {
                     "name": "piCorePlayer 11.1.0 - 64bit",
@@ -1580,12 +1580,12 @@
                     "label": "0.13%"
                 },
                 {
-                    "name": "FullpageOS (Stable)",
-                    "value": 0.13,
-                    "label": "0.13%"
+                    "name": "OctoPi (new experimental camera stack)",
+                    "value": 0.12,
+                    "label": "0.12%"
                 },
                 {
-                    "name": "OctoPi (new experimental camera stack)",
+                    "name": "FullpageOS (Stable)",
                     "value": 0.12,
                     "label": "0.12%"
                 },
@@ -1596,8 +1596,8 @@
                 },
                 {
                     "name": "RetroPie 4.8 (RPI 1/Zero)",
-                    "value": 0.12,
-                    "label": "0.12%"
+                    "value": 0.11,
+                    "label": "0.11%"
                 }
             ]
         },
@@ -1605,78 +1605,83 @@
             "today": [
                 {
                     "name": "2.0.12",
-                    "value": 84.01,
-                    "label": "84.01%"
+                    "value": 82.36,
+                    "label": "82.36%"
                 },
                 {
                     "name": "1.8.5",
-                    "value": 3.94,
-                    "label": "3.94%"
-                },
-                {
-                    "name": "2.0.0",
-                    "value": 2.44,
-                    "label": "2.44%"
-                },
-                {
-                    "name": "1.9.6",
-                    "value": 1.87,
-                    "label": "1.87%"
-                },
-                {
-                    "name": "2.0.3",
-                    "value": 1.56,
-                    "label": "1.56%"
-                },
-                {
-                    "name": "2.0.10",
-                    "value": 1.37,
-                    "label": "1.37%"
-                },
-                {
-                    "name": "2.0.7",
-                    "value": 1.33,
-                    "label": "1.33%"
-                },
-                {
-                    "name": "2.0.8",
-                    "value": 0.81,
-                    "label": "0.81%"
-                },
-                {
-                    "name": "2.0.6",
-                    "value": 0.8,
-                    "label": "0.80%"
-                },
-                {
-                    "name": "2.0.4",
-                    "value": 0.55,
-                    "label": "0.55%"
-                },
-                {
-                    "name": "1.7.2",
-                    "value": 0.36,
-                    "label": "0.36%"
-                },
-                {
-                    "name": "2.0.11",
-                    "value": 0.31,
-                    "label": "0.31%"
-                },
-                {
-                    "name": "1.9.4",
-                    "value": 0.2,
-                    "label": "0.20%"
+                    "value": 3.86,
+                    "label": "3.86%"
                 },
                 {
                     "name": "2.1.0",
-                    "value": 0.12,
-                    "label": "0.12%"
+                    "value": 2.72,
+                    "label": "2.72%"
+                },
+                {
+                    "name": "2.0.0",
+                    "value": 2.36,
+                    "label": "2.36%"
+                },
+                {
+                    "name": "1.9.6",
+                    "value": 2.0,
+                    "label": "2.00%"
+                },
+                {
+                    "name": "2.0.3",
+                    "value": 1.72,
+                    "label": "1.72%"
+                },
+                {
+                    "name": "2.0.7",
+                    "value": 1.34,
+                    "label": "1.34%"
+                },
+                {
+                    "name": "2.0.10",
+                    "value": 1.27,
+                    "label": "1.27%"
+                },
+                {
+                    "name": "2.0.6",
+                    "value": 0.61,
+                    "label": "0.61%"
+                },
+                {
+                    "name": "1.7.2",
+                    "value": 0.46,
+                    "label": "0.46%"
+                },
+                {
+                    "name": "2.0.11",
+                    "value": 0.34,
+                    "label": "0.34%"
+                },
+                {
+                    "name": "2.0.4",
+                    "value": 0.32,
+                    "label": "0.32%"
                 },
                 {
                     "name": "1.7.5",
-                    "value": 0.07,
-                    "label": "0.07%"
+                    "value": 0.13,
+                    "label": "0.13%"
+                },
+                {
+                    "name": "2.0.8",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "1.9.0",
+                    "value": 0.09,
+                    "label": "0.09%"
+                },
+                {
+                    "name": "1.9.4",
+                    "value": 0.06,
+                    "label": "0.06%"
                 },
                 {
                     "name": "1.7.4",
@@ -1684,7 +1689,149 @@
                     "label": "0.05%"
                 },
                 {
+                    "name": "2.0.9",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "1.8.4",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
                     "name": "1.8.1",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
+                    "name": "1.7.3",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
+                    "name": "2.0.2",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "2.0.1",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "2.0.5",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "1.9.5",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "0.0.0",
+                    "value": 0.01,
+                    "label": "0.01%"
+                }
+            ],
+            "week": [
+                {
+                    "name": "2.0.12",
+                    "value": 83.65,
+                    "label": "83.65%"
+                },
+                {
+                    "name": "1.8.5",
+                    "value": 4.08,
+                    "label": "4.08%"
+                },
+                {
+                    "name": "2.0.0",
+                    "value": 2.19,
+                    "label": "2.19%"
+                },
+                {
+                    "name": "2.0.3",
+                    "value": 1.65,
+                    "label": "1.65%"
+                },
+                {
+                    "name": "1.9.6",
+                    "value": 1.59,
+                    "label": "1.59%"
+                },
+                {
+                    "name": "2.1.0",
+                    "value": 1.28,
+                    "label": "1.28%"
+                },
+                {
+                    "name": "2.0.7",
+                    "value": 1.2,
+                    "label": "1.20%"
+                },
+                {
+                    "name": "2.0.10",
+                    "value": 1.19,
+                    "label": "1.19%"
+                },
+                {
+                    "name": "2.0.6",
+                    "value": 0.72,
+                    "label": "0.72%"
+                },
+                {
+                    "name": "2.0.8",
+                    "value": 0.55,
+                    "label": "0.55%"
+                },
+                {
+                    "name": "2.0.4",
+                    "value": 0.47,
+                    "label": "0.47%"
+                },
+                {
+                    "name": "2.0.11",
+                    "value": 0.44,
+                    "label": "0.44%"
+                },
+                {
+                    "name": "1.7.2",
+                    "value": 0.39,
+                    "label": "0.39%"
+                },
+                {
+                    "name": "1.9.4",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "1.7.5",
+                    "value": 0.14,
+                    "label": "0.14%"
+                },
+                {
+                    "name": "1.7.3",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "1.7.4",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "1.8.1",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "2.0.9",
+                    "value": 0.04,
+                    "label": "0.04%"
+                },
+                {
+                    "name": "1.9.0",
                     "value": 0.04,
                     "label": "0.04%"
                 },
@@ -1699,34 +1846,29 @@
                     "label": "0.03%"
                 },
                 {
-                    "name": "1.7.3",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "2.0.9",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "1.9.0",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
                     "name": "1.9.5",
                     "value": 0.02,
                     "label": "0.02%"
                 },
                 {
                     "name": "2.0.1",
+                    "value": 0.02,
+                    "label": "0.02%"
+                },
+                {
+                    "name": "1.7.1",
                     "value": 0.01,
                     "label": "0.01%"
                 },
                 {
-                    "name": "2.0.5",
-                    "value": 0.0,
-                    "label": "0.00%"
+                    "name": "0.0.0",
+                    "value": 0.01,
+                    "label": "0.01%"
+                },
+                {
+                    "name": "1.9.3",
+                    "value": 0.01,
+                    "label": "0.01%"
                 },
                 {
                     "name": "1.8.3",
@@ -1734,46 +1876,46 @@
                     "label": "0.00%"
                 },
                 {
-                    "name": "1.7.1",
+                    "name": "2.0.5",
                     "value": 0.0,
                     "label": "0.00%"
                 },
                 {
-                    "name": "0.0.0",
+                    "name": "1.9.1",
                     "value": 0.0,
                     "label": "0.00%"
                 }
             ],
-            "week": [
+            "month": [
                 {
                     "name": "2.0.12",
-                    "value": 84.19,
-                    "label": "84.19%"
+                    "value": 83.98,
+                    "label": "83.98%"
                 },
                 {
                     "name": "1.8.5",
-                    "value": 4.09,
-                    "label": "4.09%"
+                    "value": 4.13,
+                    "label": "4.13%"
                 },
                 {
                     "name": "2.0.0",
-                    "value": 2.36,
-                    "label": "2.36%"
+                    "value": 2.25,
+                    "label": "2.25%"
                 },
                 {
                     "name": "1.9.6",
-                    "value": 1.72,
-                    "label": "1.72%"
+                    "value": 1.69,
+                    "label": "1.69%"
                 },
                 {
                     "name": "2.0.3",
-                    "value": 1.6,
-                    "label": "1.60%"
+                    "value": 1.66,
+                    "label": "1.66%"
                 },
                 {
                     "name": "2.0.10",
-                    "value": 1.35,
-                    "label": "1.35%"
+                    "value": 1.32,
+                    "label": "1.32%"
                 },
                 {
                     "name": "2.0.7",
@@ -1782,18 +1924,18 @@
                 },
                 {
                     "name": "2.0.6",
-                    "value": 0.69,
-                    "label": "0.69%"
+                    "value": 0.71,
+                    "label": "0.71%"
                 },
                 {
                     "name": "2.0.8",
-                    "value": 0.69,
-                    "label": "0.69%"
+                    "value": 0.61,
+                    "label": "0.61%"
                 },
                 {
                     "name": "2.0.11",
-                    "value": 0.47,
-                    "label": "0.47%"
+                    "value": 0.52,
+                    "label": "0.52%"
                 },
                 {
                     "name": "2.0.4",
@@ -1806,166 +1948,14 @@
                     "label": "0.39%"
                 },
                 {
-                    "name": "1.9.4",
-                    "value": 0.17,
-                    "label": "0.17%"
-                },
-                {
-                    "name": "1.7.5",
-                    "value": 0.17,
-                    "label": "0.17%"
-                },
-                {
                     "name": "2.1.0",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "1.7.3",
-                    "value": 0.05,
-                    "label": "0.05%"
-                },
-                {
-                    "name": "1.8.1",
-                    "value": 0.04,
-                    "label": "0.04%"
-                },
-                {
-                    "name": "1.9.5",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "1.8.4",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "1.9.0",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "2.0.9",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
-                    "name": "1.7.4",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "2.0.1",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "2.0.2",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "1.9.3",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "1.7.1",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "1.8.3",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "1.9.1",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
-                    "name": "0.0.0",
-                    "value": 0.0,
-                    "label": "0.00%"
-                },
-                {
-                    "name": "2.0.5",
-                    "value": 0.0,
-                    "label": "0.00%"
-                },
-                {
-                    "name": "1.7",
-                    "value": 0.0,
-                    "label": "0.00%"
-                }
-            ],
-            "month": [
-                {
-                    "name": "2.0.12",
-                    "value": 83.9,
-                    "label": "83.90%"
-                },
-                {
-                    "name": "1.8.5",
-                    "value": 4.19,
-                    "label": "4.19%"
-                },
-                {
-                    "name": "2.0.0",
-                    "value": 2.28,
-                    "label": "2.28%"
-                },
-                {
-                    "name": "1.9.6",
-                    "value": 1.76,
-                    "label": "1.76%"
-                },
-                {
-                    "name": "2.0.3",
-                    "value": 1.66,
-                    "label": "1.66%"
-                },
-                {
-                    "name": "2.0.10",
-                    "value": 1.4,
-                    "label": "1.40%"
-                },
-                {
-                    "name": "2.0.7",
-                    "value": 1.28,
-                    "label": "1.28%"
-                },
-                {
-                    "name": "2.0.6",
-                    "value": 0.73,
-                    "label": "0.73%"
-                },
-                {
-                    "name": "2.0.8",
-                    "value": 0.62,
-                    "label": "0.62%"
-                },
-                {
-                    "name": "2.0.11",
-                    "value": 0.58,
-                    "label": "0.58%"
-                },
-                {
-                    "name": "2.0.4",
-                    "value": 0.47,
-                    "label": "0.47%"
-                },
-                {
-                    "name": "1.7.2",
-                    "value": 0.4,
-                    "label": "0.40%"
+                    "value": 0.34,
+                    "label": "0.34%"
                 },
                 {
                     "name": "1.9.4",
-                    "value": 0.19,
-                    "label": "0.19%"
+                    "value": 0.18,
+                    "label": "0.18%"
                 },
                 {
                     "name": "1.7.5",
@@ -1988,11 +1978,6 @@
                     "label": "0.03%"
                 },
                 {
-                    "name": "2.1.0",
-                    "value": 0.03,
-                    "label": "0.03%"
-                },
-                {
                     "name": "1.8.4",
                     "value": 0.03,
                     "label": "0.03%"
@@ -2004,16 +1989,16 @@
                 },
                 {
                     "name": "1.9.0",
+                    "value": 0.03,
+                    "label": "0.03%"
+                },
+                {
+                    "name": "1.9.5",
                     "value": 0.02,
                     "label": "0.02%"
                 },
                 {
                     "name": "2.0.2",
-                    "value": 0.02,
-                    "label": "0.02%"
-                },
-                {
-                    "name": "1.9.5",
                     "value": 0.02,
                     "label": "0.02%"
                 },
@@ -2028,22 +2013,17 @@
                     "label": "0.01%"
                 },
                 {
-                    "name": "1.8.3",
-                    "value": 0.01,
-                    "label": "0.01%"
-                },
-                {
                     "name": "1.7.1",
                     "value": 0.01,
                     "label": "0.01%"
                 },
                 {
-                    "name": "1.9.1",
+                    "name": "1.8.3",
                     "value": 0.01,
                     "label": "0.01%"
                 },
                 {
-                    "name": "2.0.5",
+                    "name": "1.9.1",
                     "value": 0.0,
                     "label": "0.00%"
                 },
@@ -2053,12 +2033,12 @@
                     "label": "0.00%"
                 },
                 {
-                    "name": "1.7",
+                    "name": "2.0.5",
                     "value": 0.0,
                     "label": "0.00%"
                 },
                 {
-                    "name": "9.9.9",
+                    "name": "1.7",
                     "value": 0.0,
                     "label": "0.00%"
                 },
@@ -2073,360 +2053,98 @@
             "today": [
                 {
                     "name": "en_US",
-                    "value": 40.35,
-                    "label": "40.35%"
+                    "value": 45.08,
+                    "label": "45.08%"
                 },
                 {
                     "name": "de_DE",
-                    "value": 13.31,
-                    "label": "13.31%"
+                    "value": 9.55,
+                    "label": "9.55%"
                 },
                 {
                     "name": "en_GB",
-                    "value": 9.12,
-                    "label": "9.12%"
-                },
-                {
-                    "name": "fr_FR",
-                    "value": 5.25,
-                    "label": "5.25%"
+                    "value": 7.09,
+                    "label": "7.09%"
                 },
                 {
                     "name": "zh_CN",
-                    "value": 4.45,
-                    "label": "4.45%"
+                    "value": 6.09,
+                    "label": "6.09%"
+                },
+                {
+                    "name": "fr_FR",
+                    "value": 4.32,
+                    "label": "4.32%"
                 },
                 {
                     "name": "ja_JP",
-                    "value": 3.32,
-                    "label": "3.32%"
-                },
-                {
-                    "name": "es_ES",
-                    "value": 2.5,
-                    "label": "2.50%"
-                },
-                {
-                    "name": "ru_RU",
-                    "value": 2.48,
-                    "label": "2.48%"
-                },
-                {
-                    "name": "it_IT",
-                    "value": 2.03,
-                    "label": "2.03%"
-                },
-                {
-                    "name": "nl_NL",
-                    "value": 1.75,
-                    "label": "1.75%"
-                },
-                {
-                    "name": "pt_BR",
-                    "value": 1.38,
-                    "label": "1.38%"
-                },
-                {
-                    "name": "pl_PL",
-                    "value": 1.37,
-                    "label": "1.37%"
+                    "value": 4.24,
+                    "label": "4.24%"
                 },
                 {
                     "name": "ko_KR",
-                    "value": 1.36,
-                    "label": "1.36%"
+                    "value": 3.2,
+                    "label": "3.20%"
                 },
                 {
-                    "name": "es_MX",
-                    "value": 1.02,
-                    "label": "1.02%"
+                    "name": "ru_RU",
+                    "value": 2.41,
+                    "label": "2.41%"
                 },
                 {
-                    "name": "zh_TW",
-                    "value": 0.88,
-                    "label": "0.88%"
+                    "name": "es_ES",
+                    "value": 1.72,
+                    "label": "1.72%"
+                },
+                {
+                    "name": "nl_NL",
+                    "value": 1.56,
+                    "label": "1.56%"
+                },
+                {
+                    "name": "it_IT",
+                    "value": 1.34,
+                    "label": "1.34%"
                 },
                 {
                     "name": "tr_TR",
-                    "value": 0.87,
-                    "label": "0.87%"
-                },
-                {
-                    "name": "en_IN",
-                    "value": 0.85,
-                    "label": "0.85%"
-                },
-                {
-                    "name": "uk_UA",
-                    "value": 0.72,
-                    "label": "0.72%"
-                },
-                {
-                    "name": "sv_SE",
-                    "value": 0.7,
-                    "label": "0.70%"
-                },
-                {
-                    "name": "cs_CZ",
-                    "value": 0.66,
-                    "label": "0.66%"
+                    "value": 1.26,
+                    "label": "1.26%"
                 },
                 {
                     "name": "en_AU",
-                    "value": 0.63,
-                    "label": "0.63%"
-                },
-                {
-                    "name": "en_CA",
-                    "value": 0.51,
-                    "label": "0.51%"
-                },
-                {
-                    "name": "pt_PT",
-                    "value": 0.45,
-                    "label": "0.45%"
-                },
-                {
-                    "name": "hu_HU",
-                    "value": 0.34,
-                    "label": "0.34%"
-                },
-                {
-                    "name": "da_DK",
-                    "value": 0.32,
-                    "label": "0.32%"
-                },
-                {
-                    "name": "nb_NO",
-                    "value": 0.28,
-                    "label": "0.28%"
-                },
-                {
-                    "name": "de_CH",
-                    "value": 0.24,
-                    "label": "0.24%"
-                },
-                {
-                    "name": "de",
-                    "value": 0.24,
-                    "label": "0.24%"
-                },
-                {
-                    "name": "fi_FI",
-                    "value": 0.22,
-                    "label": "0.22%"
-                },
-                {
-                    "name": "ar_SA",
-                    "value": 0.2,
-                    "label": "0.20%"
-                },
-                {
-                    "name": "sk_SK",
-                    "value": 0.19,
-                    "label": "0.19%"
-                },
-                {
-                    "name": "en_NL",
-                    "value": 0.17,
-                    "label": "0.17%"
-                },
-                {
-                    "name": "en_DE",
-                    "value": 0.16,
-                    "label": "0.16%"
-                },
-                {
-                    "name": "en_CH",
-                    "value": 0.15,
-                    "label": "0.15%"
-                },
-                {
-                    "name": "de_AT",
-                    "value": 0.15,
-                    "label": "0.15%"
-                },
-                {
-                    "name": "en_ZA",
-                    "value": 0.13,
-                    "label": "0.13%"
-                },
-                {
-                    "name": "fr_CA",
-                    "value": 0.12,
-                    "label": "0.12%"
-                },
-                {
-                    "name": "el_GR",
-                    "value": 0.11,
-                    "label": "0.11%"
-                },
-                {
-                    "name": "en_NZ",
-                    "value": 0.1,
-                    "label": "0.10%"
-                },
-                {
-                    "name": "en_SE",
-                    "value": 0.09,
-                    "label": "0.09%"
-                },
-                {
-                    "name": "en_IL",
-                    "value": 0.09,
-                    "label": "0.09%"
-                },
-                {
-                    "name": "en_IE",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "fr",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "en",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "ca_ES",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "fr_BE",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "es_AR",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "en_UA",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "th_TH",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "nl_BE",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "sl_SI",
-                    "value": 0.06,
-                    "label": "0.06%"
-                }
-            ],
-            "week": [
-                {
-                    "name": "en_US",
-                    "value": 41.25,
-                    "label": "41.25%"
-                },
-                {
-                    "name": "de_DE",
-                    "value": 13.53,
-                    "label": "13.53%"
-                },
-                {
-                    "name": "en_GB",
-                    "value": 8.93,
-                    "label": "8.93%"
-                },
-                {
-                    "name": "fr_FR",
-                    "value": 5.28,
-                    "label": "5.28%"
-                },
-                {
-                    "name": "zh_CN",
-                    "value": 3.72,
-                    "label": "3.72%"
-                },
-                {
-                    "name": "ru_RU",
-                    "value": 2.7,
-                    "label": "2.70%"
-                },
-                {
-                    "name": "es_ES",
-                    "value": 2.64,
-                    "label": "2.64%"
-                },
-                {
-                    "name": "ja_JP",
-                    "value": 2.64,
-                    "label": "2.64%"
-                },
-                {
-                    "name": "it_IT",
-                    "value": 2.06,
-                    "label": "2.06%"
-                },
-                {
-                    "name": "nl_NL",
-                    "value": 1.96,
-                    "label": "1.96%"
-                },
-                {
-                    "name": "pt_BR",
-                    "value": 1.69,
-                    "label": "1.69%"
-                },
-                {
-                    "name": "pl_PL",
-                    "value": 1.49,
-                    "label": "1.49%"
-                },
-                {
-                    "name": "ko_KR",
-                    "value": 1.15,
-                    "label": "1.15%"
+                    "value": 1.13,
+                    "label": "1.13%"
                 },
                 {
                     "name": "es_MX",
-                    "value": 1.04,
-                    "label": "1.04%"
-                },
-                {
-                    "name": "tr_TR",
                     "value": 0.97,
                     "label": "0.97%"
                 },
                 {
-                    "name": "sv_SE",
-                    "value": 0.73,
-                    "label": "0.73%"
+                    "name": "zh_TW",
+                    "value": 0.91,
+                    "label": "0.91%"
                 },
                 {
-                    "name": "zh_TW",
-                    "value": 0.73,
-                    "label": "0.73%"
+                    "name": "pl_PL",
+                    "value": 0.9,
+                    "label": "0.90%"
                 },
                 {
                     "name": "cs_CZ",
-                    "value": 0.67,
-                    "label": "0.67%"
+                    "value": 0.9,
+                    "label": "0.90%"
+                },
+                {
+                    "name": "pt_BR",
+                    "value": 0.8,
+                    "label": "0.80%"
                 },
                 {
                     "name": "en_IN",
-                    "value": 0.65,
-                    "label": "0.65%"
-                },
-                {
-                    "name": "en_CA",
-                    "value": 0.64,
-                    "label": "0.64%"
+                    "value": 0.71,
+                    "label": "0.71%"
                 },
                 {
                     "name": "uk_UA",
@@ -2434,94 +2152,109 @@
                     "label": "0.60%"
                 },
                 {
-                    "name": "en_AU",
-                    "value": 0.53,
-                    "label": "0.53%"
-                },
-                {
-                    "name": "pt_PT",
-                    "value": 0.45,
-                    "label": "0.45%"
+                    "name": "en_CA",
+                    "value": 0.56,
+                    "label": "0.56%"
                 },
                 {
                     "name": "da_DK",
+                    "value": 0.46,
+                    "label": "0.46%"
+                },
+                {
+                    "name": "sv_SE",
                     "value": 0.41,
                     "label": "0.41%"
                 },
                 {
-                    "name": "hu_HU",
-                    "value": 0.4,
-                    "label": "0.40%"
+                    "name": "th_TH",
+                    "value": 0.26,
+                    "label": "0.26%"
+                },
+                {
+                    "name": "vi_VN",
+                    "value": 0.24,
+                    "label": "0.24%"
                 },
                 {
                     "name": "nb_NO",
-                    "value": 0.3,
-                    "label": "0.30%"
+                    "value": 0.24,
+                    "label": "0.24%"
                 },
                 {
-                    "name": "de_AT",
-                    "value": 0.23,
-                    "label": "0.23%"
-                },
-                {
-                    "name": "fi_FI",
+                    "name": "en_NL",
                     "value": 0.22,
                     "label": "0.22%"
                 },
                 {
-                    "name": "de_CH",
-                    "value": 0.21,
-                    "label": "0.21%"
-                },
-                {
-                    "name": "de",
-                    "value": 0.21,
-                    "label": "0.21%"
-                },
-                {
                     "name": "sk_SK",
+                    "value": 0.21,
+                    "label": "0.21%"
+                },
+                {
+                    "name": "pt_PT",
                     "value": 0.2,
                     "label": "0.20%"
                 },
                 {
-                    "name": "en_DE",
-                    "value": 0.19,
-                    "label": "0.19%"
+                    "name": "hu_HU",
+                    "value": 0.2,
+                    "label": "0.20%"
                 },
                 {
-                    "name": "fr_CA",
-                    "value": 0.18,
-                    "label": "0.18%"
+                    "name": "de_CH",
+                    "value": 0.2,
+                    "label": "0.20%"
+                },
+                {
+                    "name": "fi_FI",
+                    "value": 0.16,
+                    "label": "0.16%"
+                },
+                {
+                    "name": "en_NZ",
+                    "value": 0.16,
+                    "label": "0.16%"
                 },
                 {
                     "name": "en",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "de_AT",
                     "value": 0.13,
                     "label": "0.13%"
                 },
                 {
-                    "name": "en_NL",
+                    "name": "ar_SA",
+                    "value": 0.13,
+                    "label": "0.13%"
+                },
+                {
+                    "name": "fr_CA",
                     "value": 0.12,
                     "label": "0.12%"
                 },
                 {
-                    "name": "ar_SA",
+                    "name": "en_BE",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "en_AT",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "de",
                     "value": 0.11,
                     "label": "0.11%"
                 },
                 {
                     "name": "el_GR",
-                    "value": 0.1,
-                    "label": "0.10%"
-                },
-                {
-                    "name": "en_ZA",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "en_NZ",
-                    "value": 0.08,
-                    "label": "0.08%"
+                    "value": 0.09,
+                    "label": "0.09%"
                 },
                 {
                     "name": "fr_BE",
@@ -2529,17 +2262,12 @@
                     "label": "0.08%"
                 },
                 {
-                    "name": "fr",
+                    "name": "en_DE",
                     "value": 0.08,
                     "label": "0.08%"
                 },
                 {
-                    "name": "sl_SI",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "es_AR",
+                    "name": "en_UA",
                     "value": 0.07,
                     "label": "0.07%"
                 },
@@ -2549,24 +2277,266 @@
                     "label": "0.07%"
                 },
                 {
+                    "name": "en_JP",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "en_ID",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "sl_SI",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "it",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "es",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "en_PH",
+                    "value": 0.06,
+                    "label": "0.06%"
+                }
+            ],
+            "week": [
+                {
+                    "name": "en_US",
+                    "value": 41.46,
+                    "label": "41.46%"
+                },
+                {
+                    "name": "de_DE",
+                    "value": 13.54,
+                    "label": "13.54%"
+                },
+                {
+                    "name": "en_GB",
+                    "value": 9.16,
+                    "label": "9.16%"
+                },
+                {
+                    "name": "fr_FR",
+                    "value": 5.29,
+                    "label": "5.29%"
+                },
+                {
+                    "name": "zh_CN",
+                    "value": 3.59,
+                    "label": "3.59%"
+                },
+                {
+                    "name": "ja_JP",
+                    "value": 2.75,
+                    "label": "2.75%"
+                },
+                {
+                    "name": "es_ES",
+                    "value": 2.71,
+                    "label": "2.71%"
+                },
+                {
+                    "name": "ru_RU",
+                    "value": 2.57,
+                    "label": "2.57%"
+                },
+                {
+                    "name": "it_IT",
+                    "value": 2.14,
+                    "label": "2.14%"
+                },
+                {
+                    "name": "nl_NL",
+                    "value": 1.87,
+                    "label": "1.87%"
+                },
+                {
+                    "name": "pt_BR",
+                    "value": 1.43,
+                    "label": "1.43%"
+                },
+                {
+                    "name": "pl_PL",
+                    "value": 1.38,
+                    "label": "1.38%"
+                },
+                {
+                    "name": "ko_KR",
+                    "value": 1.23,
+                    "label": "1.23%"
+                },
+                {
+                    "name": "es_MX",
+                    "value": 0.99,
+                    "label": "0.99%"
+                },
+                {
+                    "name": "tr_TR",
+                    "value": 0.93,
+                    "label": "0.93%"
+                },
+                {
+                    "name": "cs_CZ",
+                    "value": 0.74,
+                    "label": "0.74%"
+                },
+                {
+                    "name": "sv_SE",
+                    "value": 0.7,
+                    "label": "0.70%"
+                },
+                {
+                    "name": "uk_UA",
+                    "value": 0.68,
+                    "label": "0.68%"
+                },
+                {
+                    "name": "zh_TW",
+                    "value": 0.67,
+                    "label": "0.67%"
+                },
+                {
+                    "name": "en_CA",
+                    "value": 0.64,
+                    "label": "0.64%"
+                },
+                {
+                    "name": "en_AU",
+                    "value": 0.59,
+                    "label": "0.59%"
+                },
+                {
+                    "name": "en_IN",
+                    "value": 0.56,
+                    "label": "0.56%"
+                },
+                {
+                    "name": "hu_HU",
+                    "value": 0.39,
+                    "label": "0.39%"
+                },
+                {
+                    "name": "pt_PT",
+                    "value": 0.38,
+                    "label": "0.38%"
+                },
+                {
+                    "name": "da_DK",
+                    "value": 0.35,
+                    "label": "0.35%"
+                },
+                {
+                    "name": "nb_NO",
+                    "value": 0.27,
+                    "label": "0.27%"
+                },
+                {
+                    "name": "de_AT",
+                    "value": 0.24,
+                    "label": "0.24%"
+                },
+                {
+                    "name": "fi_FI",
+                    "value": 0.23,
+                    "label": "0.23%"
+                },
+                {
+                    "name": "sk_SK",
+                    "value": 0.22,
+                    "label": "0.22%"
+                },
+                {
+                    "name": "de_CH",
+                    "value": 0.22,
+                    "label": "0.22%"
+                },
+                {
+                    "name": "fr_CA",
+                    "value": 0.22,
+                    "label": "0.22%"
+                },
+                {
+                    "name": "de",
+                    "value": 0.19,
+                    "label": "0.19%"
+                },
+                {
+                    "name": "en_DE",
+                    "value": 0.18,
+                    "label": "0.18%"
+                },
+                {
+                    "name": "en",
+                    "value": 0.15,
+                    "label": "0.15%"
+                },
+                {
+                    "name": "en_NL",
+                    "value": 0.14,
+                    "label": "0.14%"
+                },
+                {
+                    "name": "el_GR",
+                    "value": 0.12,
+                    "label": "0.12%"
+                },
+                {
+                    "name": "fr",
+                    "value": 0.1,
+                    "label": "0.10%"
+                },
+                {
+                    "name": "ar_SA",
+                    "value": 0.09,
+                    "label": "0.09%"
+                },
+                {
+                    "name": "en_NZ",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "en_ZA",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "en_IE",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "en_IL",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "en_SE",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "sl_SI",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
                     "name": "nl_BE",
                     "value": 0.07,
                     "label": "0.07%"
                 },
                 {
-                    "name": "en_CH",
+                    "name": "vi_VN",
                     "value": 0.07,
                     "label": "0.07%"
-                },
-                {
-                    "name": "en_IL",
-                    "value": 0.06,
-                    "label": "0.06%"
-                },
-                {
-                    "name": "en_IE",
-                    "value": 0.06,
-                    "label": "0.06%"
                 },
                 {
                     "name": "ca_ES",
@@ -2574,12 +2544,22 @@
                     "label": "0.06%"
                 },
                 {
-                    "name": "vi_VN",
+                    "name": "es_AR",
                     "value": 0.06,
                     "label": "0.06%"
                 },
                 {
-                    "name": "he_IL",
+                    "name": "en_CH",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "fr_BE",
+                    "value": 0.06,
+                    "label": "0.06%"
+                },
+                {
+                    "name": "en_PL",
                     "value": 0.06,
                     "label": "0.06%"
                 }
@@ -2587,48 +2567,48 @@
             "month": [
                 {
                     "name": "en_US",
-                    "value": 41.1,
-                    "label": "41.10%"
+                    "value": 41.35,
+                    "label": "41.35%"
                 },
                 {
                     "name": "de_DE",
-                    "value": 13.71,
-                    "label": "13.71%"
+                    "value": 13.63,
+                    "label": "13.63%"
                 },
                 {
                     "name": "en_GB",
-                    "value": 9.11,
-                    "label": "9.11%"
+                    "value": 9.08,
+                    "label": "9.08%"
                 },
                 {
                     "name": "fr_FR",
-                    "value": 5.37,
-                    "label": "5.37%"
+                    "value": 5.34,
+                    "label": "5.34%"
                 },
                 {
                     "name": "zh_CN",
-                    "value": 3.56,
-                    "label": "3.56%"
+                    "value": 3.59,
+                    "label": "3.59%"
                 },
                 {
                     "name": "es_ES",
-                    "value": 2.74,
-                    "label": "2.74%"
+                    "value": 2.72,
+                    "label": "2.72%"
                 },
                 {
                     "name": "ru_RU",
-                    "value": 2.71,
-                    "label": "2.71%"
+                    "value": 2.68,
+                    "label": "2.68%"
                 },
                 {
                     "name": "ja_JP",
-                    "value": 2.39,
-                    "label": "2.39%"
+                    "value": 2.47,
+                    "label": "2.47%"
                 },
                 {
                     "name": "it_IT",
-                    "value": 2.17,
-                    "label": "2.17%"
+                    "value": 2.13,
+                    "label": "2.13%"
                 },
                 {
                     "name": "nl_NL",
@@ -2637,28 +2617,28 @@
                 },
                 {
                     "name": "pt_BR",
-                    "value": 1.73,
-                    "label": "1.73%"
+                    "value": 1.67,
+                    "label": "1.67%"
                 },
                 {
                     "name": "pl_PL",
-                    "value": 1.52,
-                    "label": "1.52%"
+                    "value": 1.48,
+                    "label": "1.48%"
                 },
                 {
                     "name": "ko_KR",
-                    "value": 1.25,
-                    "label": "1.25%"
+                    "value": 1.22,
+                    "label": "1.22%"
                 },
                 {
                     "name": "es_MX",
-                    "value": 1.09,
-                    "label": "1.09%"
+                    "value": 1.06,
+                    "label": "1.06%"
                 },
                 {
                     "name": "tr_TR",
-                    "value": 0.91,
-                    "label": "0.91%"
+                    "value": 0.93,
+                    "label": "0.93%"
                 },
                 {
                     "name": "cs_CZ",
@@ -2672,43 +2652,43 @@
                 },
                 {
                     "name": "zh_TW",
-                    "value": 0.68,
-                    "label": "0.68%"
-                },
-                {
-                    "name": "en_IN",
-                    "value": 0.64,
-                    "label": "0.64%"
+                    "value": 0.66,
+                    "label": "0.66%"
                 },
                 {
                     "name": "en_CA",
+                    "value": 0.63,
+                    "label": "0.63%"
+                },
+                {
+                    "name": "en_IN",
                     "value": 0.62,
                     "label": "0.62%"
                 },
                 {
                     "name": "uk_UA",
-                    "value": 0.56,
-                    "label": "0.56%"
+                    "value": 0.58,
+                    "label": "0.58%"
                 },
                 {
                     "name": "en_AU",
-                    "value": 0.52,
-                    "label": "0.52%"
+                    "value": 0.53,
+                    "label": "0.53%"
                 },
                 {
                     "name": "pt_PT",
-                    "value": 0.42,
-                    "label": "0.42%"
+                    "value": 0.41,
+                    "label": "0.41%"
                 },
                 {
                     "name": "da_DK",
-                    "value": 0.4,
-                    "label": "0.40%"
+                    "value": 0.39,
+                    "label": "0.39%"
                 },
                 {
                     "name": "hu_HU",
-                    "value": 0.37,
-                    "label": "0.37%"
+                    "value": 0.39,
+                    "label": "0.39%"
                 },
                 {
                     "name": "nb_NO",
@@ -2722,11 +2702,16 @@
                 },
                 {
                     "name": "fi_FI",
+                    "value": 0.22,
+                    "label": "0.22%"
+                },
+                {
+                    "name": "sk_SK",
                     "value": 0.21,
                     "label": "0.21%"
                 },
                 {
-                    "name": "sk_SK",
+                    "name": "de_CH",
                     "value": 0.21,
                     "label": "0.21%"
                 },
@@ -2737,13 +2722,8 @@
                 },
                 {
                     "name": "de",
-                    "value": 0.2,
-                    "label": "0.20%"
-                },
-                {
-                    "name": "de_CH",
-                    "value": 0.2,
-                    "label": "0.20%"
+                    "value": 0.19,
+                    "label": "0.19%"
                 },
                 {
                     "name": "en_DE",
@@ -2776,27 +2756,22 @@
                     "label": "0.09%"
                 },
                 {
-                    "name": "sl_SI",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
-                    "name": "fr_BE",
-                    "value": 0.08,
-                    "label": "0.08%"
-                },
-                {
                     "name": "en_ZA",
-                    "value": 0.07,
-                    "label": "0.07%"
+                    "value": 0.08,
+                    "label": "0.08%"
                 },
                 {
                     "name": "en_NZ",
+                    "value": 0.08,
+                    "label": "0.08%"
+                },
+                {
+                    "name": "sl_SI",
                     "value": 0.07,
                     "label": "0.07%"
                 },
                 {
-                    "name": "nl_BE",
+                    "name": "fr_BE",
                     "value": 0.07,
                     "label": "0.07%"
                 },
@@ -2806,22 +2781,17 @@
                     "label": "0.07%"
                 },
                 {
-                    "name": "fr_CH",
+                    "name": "en_IE",
+                    "value": 0.07,
+                    "label": "0.07%"
+                },
+                {
+                    "name": "nl_BE",
                     "value": 0.07,
                     "label": "0.07%"
                 },
                 {
                     "name": "en_SE",
-                    "value": 0.07,
-                    "label": "0.07%"
-                },
-                {
-                    "name": "en_IE",
-                    "value": 0.06,
-                    "label": "0.06%"
-                },
-                {
-                    "name": "he_IL",
                     "value": 0.06,
                     "label": "0.06%"
                 },
@@ -2831,7 +2801,7 @@
                     "label": "0.06%"
                 },
                 {
-                    "name": "th_TH",
+                    "name": "fr_CH",
                     "value": 0.06,
                     "label": "0.06%"
                 },
@@ -2839,6 +2809,16 @@
                     "name": "es_AR",
                     "value": 0.06,
                     "label": "0.06%"
+                },
+                {
+                    "name": "ca_ES",
+                    "value": 0.05,
+                    "label": "0.05%"
+                },
+                {
+                    "name": "vi_VN",
+                    "value": 0.05,
+                    "label": "0.05%"
                 }
             ]
         },
@@ -2846,40 +2826,35 @@
             "today": [
                 {
                     "name": "x86_64",
-                    "value": 82.79,
-                    "label": "82.79%"
+                    "value": 82.9,
+                    "label": "82.90%"
                 },
                 {
                     "name": "arm64",
-                    "value": 17.14,
-                    "label": "17.14%"
+                    "value": 17.0,
+                    "label": "17.00%"
                 },
                 {
                     "name": "arm",
-                    "value": 0.05,
-                    "label": "0.05%"
-                },
-                {
-                    "name": "i386",
-                    "value": 0.02,
-                    "label": "0.02%"
+                    "value": 0.1,
+                    "label": "0.10%"
                 }
             ],
             "week": [
                 {
                     "name": "x86_64",
-                    "value": 82.18,
-                    "label": "82.18%"
+                    "value": 82.22,
+                    "label": "82.22%"
                 },
                 {
                     "name": "arm64",
-                    "value": 17.66,
-                    "label": "17.66%"
+                    "value": 17.65,
+                    "label": "17.65%"
                 },
                 {
                     "name": "arm",
-                    "value": 0.13,
-                    "label": "0.13%"
+                    "value": 0.11,
+                    "label": "0.11%"
                 },
                 {
                     "name": "i386",
@@ -2890,13 +2865,13 @@
             "month": [
                 {
                     "name": "x86_64",
-                    "value": 82.46,
-                    "label": "82.46%"
+                    "value": 82.37,
+                    "label": "82.37%"
                 },
                 {
                     "name": "arm64",
-                    "value": 17.42,
-                    "label": "17.42%"
+                    "value": 17.5,
+                    "label": "17.50%"
                 },
                 {
                     "name": "arm",

@@ -9449,3 +9449,109 @@ date,dimension,label,percent
 2026-12-14,locale,en_CH,0.06
 2026-12-14,locale,th_TH,0.06
 2026-12-14,locale,es_AR,0.06
+2026-12-21,os,Raspberry Pi OS (64-bit),37.96
+2026-12-21,os,Raspberry Pi OS (other),28.97
+2026-12-21,os,Home Assistant,7.06
+2026-12-21,os,Raspberry Pi OS (32-bit),6.10
+2026-12-21,os,Ubuntu,4.37
+2026-12-21,os,Bootloader (Pi 4 family),1.69
+2026-12-21,os,Recalbox,1.59
+2026-12-21,os,"Raspberry Pi OS (Legacy, 32-bit)",1.46
+2026-12-21,os,OctoPi,1.22
+2026-12-21,os,RetroPie,1.10
+2026-12-21,os,Bootloader (Pi 5 family),1.01
+2026-12-21,os,Mainsail OS,0.86
+2026-12-21,os,LibreELEC,0.81
+2026-12-21,os,DietPi,0.73
+2026-12-21,os,moOde audio player,0.65
+2026-12-21,os,Kali Linux,0.56
+2026-12-21,os,Volumio,0.43
+2026-12-21,os,PINN,0.29
+2026-12-21,os,Homebridge,0.27
+2026-12-21,os,Falcon Player (FPP),0.24
+2026-12-21,os,piCorePlayer,0.24
+2026-12-21,os,Android by emteria,0.24
+2026-12-21,os,Alpine Linux,0.22
+2026-12-21,os,Armbian OS,0.19
+2026-12-21,os,Anthias,0.16
+2026-12-21,os,OSMC,0.15
+2026-12-21,os,DAKboard,0.15
+2026-12-21,os,FullPageOS,0.15
+2026-12-21,os,RaspAP,0.13
+2026-12-21,os,Ultramarine Linux,0.12
+2026-12-21,os,OpenCCU,0.12
+2026-12-21,os,ADS-B Feeder Image,0.08
+2026-12-21,os,openHAB,0.08
+2026-12-21,os,Bass ARM (Android),0.07
+2026-12-21,os,OctoKlipperPi,0.07
+2026-12-21,os,RISC OS Pi,0.07
+2026-12-21,os,evcc,0.07
+2026-12-21,os,Gladys Assistant,0.05
+2026-12-21,os,"SimplyPrint - 3D print anywhere, smarter",0.04
+2026-12-21,os,Yodeck Digital Signage,0.04
+2026-12-21,os,Homey Self-Hosted Server,0.03
+2026-12-21,os,eBlockerOS,0.03
+2026-12-21,os,FreedomBox,0.02
+2026-12-21,os,Apertis,0.02
+2026-12-21,os,VEX Tournament Manager,0.02
+2026-12-21,os,MoodleBox,0.02
+2026-12-21,os,SatNOGS,0.01
+2026-12-21,os,Repetier-Server,0.01
+2026-12-21,os,Screenly Digital Signage,0.01
+2026-12-21,os,Misc utility images,0.01
+2026-12-21,os,LoLaOS,0.01
+2026-12-21,host_arch,x86_64,82.37
+2026-12-21,host_arch,arm64,17.50
+2026-12-21,host_arch,arm,0.10
+2026-12-21,host_arch,i386,0.02
+2026-12-21,locale,en_US,41.35
+2026-12-21,locale,de_DE,13.63
+2026-12-21,locale,en_GB,9.08
+2026-12-21,locale,fr_FR,5.34
+2026-12-21,locale,zh_CN,3.59
+2026-12-21,locale,es_ES,2.72
+2026-12-21,locale,ru_RU,2.68
+2026-12-21,locale,ja_JP,2.47
+2026-12-21,locale,it_IT,2.13
+2026-12-21,locale,nl_NL,1.86
+2026-12-21,locale,pt_BR,1.67
+2026-12-21,locale,pl_PL,1.48
+2026-12-21,locale,ko_KR,1.22
+2026-12-21,locale,es_MX,1.06
+2026-12-21,locale,tr_TR,0.93
+2026-12-21,locale,cs_CZ,0.73
+2026-12-21,locale,sv_SE,0.72
+2026-12-21,locale,zh_TW,0.66
+2026-12-21,locale,en_CA,0.63
+2026-12-21,locale,en_IN,0.62
+2026-12-21,locale,uk_UA,0.58
+2026-12-21,locale,en_AU,0.53
+2026-12-21,locale,pt_PT,0.41
+2026-12-21,locale,da_DK,0.39
+2026-12-21,locale,hu_HU,0.39
+2026-12-21,locale,nb_NO,0.25
+2026-12-21,locale,de_AT,0.23
+2026-12-21,locale,fi_FI,0.22
+2026-12-21,locale,sk_SK,0.21
+2026-12-21,locale,de_CH,0.21
+2026-12-21,locale,fr_CA,0.20
+2026-12-21,locale,de,0.19
+2026-12-21,locale,en_DE,0.19
+2026-12-21,locale,en,0.15
+2026-12-21,locale,en_NL,0.13
+2026-12-21,locale,el_GR,0.10
+2026-12-21,locale,ar_SA,0.09
+2026-12-21,locale,fr,0.09
+2026-12-21,locale,en_ZA,0.08
+2026-12-21,locale,en_NZ,0.08
+2026-12-21,locale,sl_SI,0.07
+2026-12-21,locale,fr_BE,0.07
+2026-12-21,locale,en_IL,0.07
+2026-12-21,locale,en_IE,0.07
+2026-12-21,locale,nl_BE,0.07
+2026-12-21,locale,en_SE,0.06
+2026-12-21,locale,en_CH,0.06
+2026-12-21,locale,fr_CH,0.06
+2026-12-21,locale,es_AR,0.06
+2026-12-21,locale,ca_ES,0.05
+2026-12-21,locale,vi_VN,0.05
